@@ -8,4 +8,6 @@ The text builds on [Nikita Murzintcev’s transcription](https://latin-dict.gith
 
 The text preserves historical spelling and vowel marks. The [emendation register](edition/emendations.jsonl) records corrections to printed Latin and Greek. See the [technical guide and sources](AGENTS.md) for the editorial method.
 
-Original contributions to this edition are licensed under [CC BY 4.0](LICENSE). Public-domain material remains in the public domain. See [credits and reuse](edition/RIGHTS.md).
+The [UCLA facsimile (PDF, 168 MiB)](sources/copiouscriticale00smit.pdf?raw=1) comes from [Internet Archive](https://archive.org/details/copiouscriticale00smit). It is available separately from the dictionary ZIP.
+
+[CC BY 4.0](LICENSE) applies to the project’s original contributions. The public-domain text and the source PDF remain outside that license. See [credits and reuse](edition/RIGHTS.md).
