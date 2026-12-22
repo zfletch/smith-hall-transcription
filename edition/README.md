@@ -10,7 +10,7 @@ The edition comprises twelve preliminary pages, 964 dictionary pages and 46 page
 - Smith-Hall-1871.html gives the continuous reading text and preserves the typesetting distinctions represented in the digital edition.
 - Smith-Hall-1871.txt is a UTF-8 text derivative. Blank lines separate records. Form feeds set off the separate index half-title. Plain text loses typographical distinctions.
 - book.jsonl contains 37,383 UTF-8 JSON objects in reading order. The objects include twelve front pages, the dictionary and index entries, fifty letter dividers, two section titles, the unnumbered index half-title and two closing lines.
-- emendations.jsonl records 285 editorial corrections to printed readings in 270 entries. The before and after fields preserve the readings, including any recorded markup. Use section and page together. A record without a section field belongs to the dictionary.
+- emendations.jsonl records 288 editorial corrections to printed readings in 273 entries. The before and after fields preserve the readings, including any recorded markup. Each reason explains the editorial decision. The optional reference field gives a supporting URL or citation. The additional_references array lists further sources when present. Use section and page together. A record without a section field belongs to the dictionary.
 - RIGHTS.md and LICENSE.upstream describe provenance and terms of reuse. SHA256SUMS covers the accompanying files.
 
 ### Record format

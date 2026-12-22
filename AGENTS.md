@@ -46,7 +46,7 @@ When an apparent error concerned a quotation, the cited author, the dictionary�
 2. **Map each page.** The project reconciled PDF order, scan metadata, printed numbers and image coordinates. Archive OCR word boxes were sorted into columns and compared with independent Apple Vision OCR of the same images. Matching distinctive words in both directions across copies identified page order. Folding case, accents and ligatures was limited to finding candidates. The reading retains Unicode distinctions.
 3. **Recover whole entries.** Direct examination of photographed columns traced continuations across pages, reassigned 1,095 displaced passages, and recovered 1,295 separately searchable headings that shared source records. Dashes repeating the preceding word remain in the text. Expanded search labels distinguish the intended English compounds. Preserve a definition shared by several printed heads as a unit.
 4. **Check the printed text.** AI-assisted image comparison covered 12 preliminary pages, 964 dictionary pages and 46 index pages. The review included the index half-title and blank verso. The index was transcribed directly from its printed pages and OCR. Pairs of adjacent words anchored the comparison of OCR streams across the volume. Photographs and parallel passages helped settle discrepancies involving quotations, abbreviations, vowel quantities, Greek accents and breathings, senses, typography and cross-references. Agreement between OCR streams can mask shared errors. There has been no complete human proofread.
-5. **Verify the edition.** The continuous HTML and plain text were checked against all 37,383 ordered records. The emendation register documents 285 corrections to the printed text in 270 entries. For example, under BELOW the dictionary prints *mei sub terræ ibit imago*. The text reads *mei sub terras ibit imago*, following [Virgil, *Aeneid* 4.654](https://www.thelatinlibrary.com/vergil/aen4.shtml).
+5. **Verify the edition.** The continuous HTML and plain text were checked against all 37,383 ordered records. The emendation register documents 288 corrections to the printed text in 273 entries. For example, under BELOW the dictionary prints *mei sub terræ ibit imago*. The text reads *mei sub terras ibit imago*, following [Virgil, *Aeneid* 4.654](https://www.thelatinlibrary.com/vergil/aen4.shtml).
 
 ### How to locate a passage
 
@@ -63,8 +63,9 @@ Use `section` with `page`. Each article stays together under its opening page. F
 
 - Preserve historical English, abbreviations, authorial questions, brackets, Latin and Greek. Correct a transcription error to match the type. For a clear Latin or Greek printing error, give the defensible reading in the text and preserve the printed form, correction, page, column and evidence in [the emendation register](edition/emendations.jsonl). A difference from modern usage alone is insufficient. Escalate a genuinely unreadable passage for physical comparison before adopting a reading. Keep working doubts outside the reader.
 - Preserve record IDs, homographs, aliases, parent links, print sequence and `source_ids`. The E and F dividers preserve their two upstream IDs directly as `id`. Other inherited IDs occur in `source_ids`. Only `article`, `subentry` and `proper_name` are lexical roles. Search `headword` and `aliases`, then display `text` or `html`.
+- Give every emendation a `reason`. Use `reference` for the main supporting source when available and `additional_references` for any further citations. Preserve separate register rows for distinct changes in one passage. A shared explanation can cover several related changes.
 - Keep the stored Unicode sequence. Span offsets are zero-based code points with an exclusive end. Recalculate them after editing.
-- The 37,383 records include 27,123 articles, 1,742 subentries and 8,451 proper names. The dictionary contains 58,354 marked senses and 42,046 cross-references. Of the references, 41,686 have one destination, 53 have multiple candidates and 307 have no matching key. Preserve the printed directions without inventing links.
+- The 37,383 records include 27,123 articles, 1,742 subentries and 8,451 proper names. The dictionary contains 58,346 marked senses and 42,046 cross-references. Of the references, 41,686 have one destination, 53 have multiple candidates and 307 have no matching key. Preserve the printed directions without inventing links.
 - Compare every record’s HTML with the corresponding element in the continuous reader. Check every contents link, both closing lines and the final proper name Zwickau. The plain text joins records with two newlines, wraps the index half-title in form feeds and ends with one newline. The JSON, text, HTML and ZIP must agree after every correction.
 
 ## Validate a checkout
@@ -100,6 +101,7 @@ with ZipFile(folder / "Smith-Hall-1871.zip") as z:
 
 ids, sources, targets = set(), set(), set()
 roles = Counter()
+marks = Counter()
 with (folder / "book.jsonl").open(encoding="utf-8") as f:
     for i, line in enumerate(f, 1):
         r = json.loads(line)
@@ -109,16 +111,18 @@ with (folder / "book.jsonl").open(encoding="utf-8") as f:
         sources.update(r.get("source_ids", []))
         for s in r.get("spans", []):
             assert 0 <= s["start"] < s["end"] <= len(r["text"])
+            marks[s["kind"]] += 1
             if "target_id" in s:
                 targets.add(s["target_id"])
 assert len(ids) == 37383 and targets <= ids
+assert marks["sense"] == 58346 and marks["cross_reference"] == 42046
 assert [roles[k] for k in ("article", "subentry", "proper_name")] == [27123, 1742, 8451]
 assert {f"sh1871-{n:06d}" for n in range(1, 30252)} == sources | {"sh1871-010297", "sh1871-011452"}
 assert {"sh1871-010297", "sh1871-011452"} <= ids
 with (folder / "emendations.jsonl").open(encoding="utf-8") as f:
     notes = [json.loads(line) for line in f]
-assert len(notes) == 285 and len({n["id"] for n in notes}) == 270
-assert all(n["id"] in ids and n["before"] != n["after"] for n in notes)
+assert len(notes) == 288 and len({n["id"] for n in notes}) == 273
+assert all(n["id"] in ids and n["before"] != n["after"] and n["reason"].strip() for n in notes)
 print("Verified", len(ids), "records and", len(notes), "emendations")
 PY
 ```

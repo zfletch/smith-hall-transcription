@@ -5018,7 +5018,7 @@ angrily:
 
 angry:
 1.  īrātus: are you at all a. with me about these matters? numquid ir. es mihi propter has res? Pl.: Caesar had been very a. with them, Caesar illis fuerat iratissimus, Cic.: a. gods and poets, irati Di atque poetae, Hor.: a. imprecations, iratae preces, Hor.: the a. sea, ir. mare, Hor.: the a. winds, ir. venti, Prop. Very angry, pĕrīrātus: Mars was very a. with my father, fuit Mars meo p. patri, Pl.: Cic. Somewhat angry: sŭbīrātus: a man somewhat a. with you, homo tibi s., Cic.: v. INDIGNANT, IRRITATED.
-2.  īrācundus (prop. prone to anger, irascible; whereas iratus is actually angry: but sometimes, esp. in the poets, iracundus seems to be equiv. to iratus): the a. fleet of Achilles, ir. classis Achilleī, Hor.: a. thunder-bolts, ir. fulmina, Hor.: to be a. with any one, ir. in aliquem esse, Cic.: to become a., ir. fieri, Cic.: v. IRASCIBLE. Phr.: how a. children are with one another for slight offences, pueri inter sese quas pro levibus noxiis iras gerunt! Ter.: v. also TO BE ANGRY.
+2.  īrācundus (prop. prone to anger, irascible; whereas iratus is actually angry: but sometimes, esp. in the poets, iracundus seems to be equiv. to iratus): the a. fleet of Achilles, ir. classis Achilleï, Hor.: a. thunder-bolts, ir. fulmina, Hor.: to be a. with any one, ir. in aliquem esse, Cic.: to become a., ir. fieri, Cic.: v. IRASCIBLE. Phr.: how a. children are with one another for slight offences, pueri inter sese quas pro levibus noxiis iras gerunt! Ter.: v. also TO BE ANGRY.
 
 —, to be:
 1.  īrascor, 3 (with dat. or absol.): a wise man is never a., nunquam sapiens ir., Cic.: to be a. with one’s friends, amicis ir., Cic.: to be very a., graviter ir., Pl.: to be a. about nothing, de nihilo ir., Pl.: to be a little a., subirascor: Cic.
@@ -6451,7 +6451,7 @@ II.  To rise (of heavenly bodies and of rising from bed, &c.): ŏrior: v. TO RIS
 III.  To begin, spring up:
 1.  ŏrĭor, ortus, 4: who but will believe that this has arisen from you? hoc quis non credat abs te esse ortum? Ter.: a dispute arises, oritur controversia, Caes.
 2.  cŏŏrĭor, 4 (used in preference to the simple verb when a number of things, or the operation of a number of causes is spoken of); suddenly very great storms arose, subito tempestates coortae sunt maximae, Cic.: a sedition has arisen, coorta est seditio, Virg.: there arose a laugh from all, risus omnium coortus est, Nep.: v. TO BREAK OUT.
-3.  exŏrior, |4 (usu. to a. suddenly: also to a. out of): may some avenger a. from our bones, exoriare aliquis nostris ex ossibus ultor, Virg.: when this takes place, love must needs a., id quum contingit, amor exoriatur necesse est, Cic.: suddenly very great confusion arose, subito exorta est maxima perturbatio, Cic.: so many wars suddenly arose, tot bella repente orta sunt, Liv.
+3.  exŏrior, 4 (usu. to a. suddenly: also to a. out of): may some avenger a. from our bones, exoriare aliquis nostris ex ossibus ultor, Virg.: when this takes place, love must needs a., id quum contingit, amor exoriatur necesse est, Cic.: suddenly very great confusion arose, subito exorta est maxima perturbatio, Cic.: so many wars suddenly arose, tot bella repente orta sunt, Liv.
 4.  exsisto, stĭti, stĭtum, 3 (i. e. to come into existence; to arise out of): a somewhat difficult question a.s, e. quaestio subdifficilis, Cic.: a great dispute a.s between them, magna inter eos e. controversia, Caes.: avarice must needs a. out of luxury, ex luxuria exsistat necesse est avaritia, Cic.
 5.  nascor, nātus, 3 (lit. to be born: q. v.: hence fig., to originate, arise): Trojan Caesar shall arise from beauteous origin, nascetur pulcra Trojanus origine Caesar, Virg.: the departure arose from fear of a revolt, profectio nata est a timore defectionis, Caes.: Cic.
 IV.  To arouse oneself to action: expergiscor, 3: v. TO BESTIR ONESELF.
@@ -7240,7 +7240,7 @@ assent (subs.):
 2.  assensus, ūs: to speak with the assent of all, assensu omnium dicere, Cic.. Liv.: to withhold one’s a., a. cohibere, Cic. Phr.: he will not be able to withhold a. on the other points, in reliquis rebus non poterit insistere, Cic.: with my a., me assentiente (v. TO ASSENT): or, meo assensu: v. supr. (2): v. CONSENT.
 
 assent (v.):
-1.  assentĭo, si, sum, 4: his fellow-citizens always a.’d to his wishes, ejus semper voluntatibus cives assenserunt, Cic.
+1.  assentio, si, sum, 4: his fellow-citizens always a.’d to his wishes, ejus semper voluntatibus cives assenserunt, Cic.
 2.  assentĭor, sus, 4 (the dep. is more usual: v. Gell. 2, 25 fin.): to a. to any one’s opinion, a. alicui, Cic. (v. TO AGREE WITH): they a.’d to the opinion, sententiae sunt assensi, Cic.
 3.  concēdo, cessi, cessum, 3: v. TO GRANT (II. 2), YIELD.
 4.  annŭo (adn.), ŭi, ūtum, 3 (strictly to nod by way of assent): it may be that he spoke in anger: Silus a.s, fieri potest ut is iratus dixerit: Silus annuit, Cic.: also with dat.: to a. to a request, petenti a., Virg.: v. TO COMPLY WITH.
@@ -7627,7 +7627,7 @@ atlas: *liber s. volumen tabularum geographicarum. (The term Atlas is used by mo
 
 atmosphere:
 1.  āēr, āĕris, m.: Cic.: Ov.
-2.  coelum (“hoc coelum appellavere majores quod alio nomine aēra,” Plin.): a dense, thick a., pingue et concretum c., Cic.: a thin a., tenue c., Cic.
+2.  coelum (“hoc coelum appellavere majores quod alio nomine aëra,” Plin.): a dense, thick a., pingue et concretum c., Cic.: a thin a., tenue c., Cic.
 3.  ĭnāne, is, n. (i. e. the void, poet.): to fly through the vast a., magnum per i. volare, Virg.: Ov.: v. AIR.
 
 atmospheric: expr. by gen. of aër, coelum: as, a. changes, aëris vices or coeli mutationes.
@@ -7833,7 +7833,7 @@ attendant (adj.):
 attendant (subs.):
 1.  accensus (a kind of assistant lictor: esp. of the a. on the consul who had not the fasces): Tettius was an a. on Nero, Tettius a. Neroni fuit, Cic.
 2.  appārĭtor (the most comprehensive term to denote all kinds of official a.s on magistrates: as, lictors, apparitors, accensi): Cic.: Suet.
-3.  assectātor (a dependant): a certain old a., one of my friends, quidam vetns a., ex numero amicorum, Cic.
+3.  assectātor (a dependant): a certain old a., one of my friends, quidam vetus a., ex numero amicorum, Cic.
 4.  stīpātor (esp. of the body-guard of kings): personal a.s, corporis stipatores, Cic.: Hor.
 5.  sectātor (an a. on a candidate for office): what need is there of a.s? quid opus est sectatoribus? Cic.
 6.  sătelles, ĭtis (esp. of a king’s guard: but also used of other dependants): gold loves to make its way through the midst of a.s, aurum per medios ire satellites amat, Hor.: the a.s of Caesar, Caesaris s., Tac. Fig.: the guardian and inflexible a. of true virtue, virtutis verae custos rigidusque s., Hor.
@@ -8613,7 +8613,7 @@ II.  Averse, reluctant; q. v.: pĭger.
 III.  Slow, dull: pĭger, gra, grum: you seemed sometimes b., sometimes timid in military matters, interdum p., interdum timidus in re militari videbare, Cic.: b. in warfare, militiae piger, Hor.: v. SLOW, DULL.
 IV.  Late; q. v.
 
-backwardness: tardĭtas, pigrĭtĭa: v. RELUCTANCE; LATENESS.
+backwardness: tardĭtas, pigrĭtia: v. RELUCTANCE; LATENESS.
 
 backwards:
 I.  With the back foremost: retro: to row a vessel b., retro inhibere navem, Liv.: v. TO BACK. Phr.: he dragged the oxen by their tails b. into the cave, aversos boves caudis in speluncam traxit, Liv.
@@ -10301,7 +10301,7 @@ behaviour: mōres, um, m. (including however character as well as manners): his 
 
 behead:
 1.  secūri fĕrio, 4, or percŭtĭo, cussi, cussum, 3 (the former usu. in imperf. tenses): Cic.: Liv.
-2.  securī nĕco, 1 (less frequent): Liv.
+2.  securi nĕco, 1 (less frequent): Liv.
 3.  dētrunco, 1: bodies b.’d with a sword, gladio detruncata corpora, Liv.
 4.  dēcollo, 1: Sen. Apocol.: Suet.
 N.B. The axe (securis) was the legitimate instrument of decapitation; hence securi ferio, etc. are the proper expr. for the punishment of beheading: detrunco is to sever a man’s head from his body, in battle or elsewhere (= caput alicui praecidere, abscidere): decollo is a late and inelegant word.
@@ -10767,7 +10767,7 @@ besmear:
 (N.B. Illino, oblĭno, allĭno, denote the smearing of a substance upon something.)
 8.  pĕrungo, unxi, unctum, 3: with faces b.’d with wine-lees, faecibus ora peruncti, Hor.
 
-besmeared: dēlĭbŭtus, oblĭtus: Cic.: Hor.: v. also TO BESMEAR.
+besmeared: dēlĭbūtus, oblĭtus: Cic.: Hor.: v. also TO BESMEAR.
 
 besom: scōpae, arum (lit. twigs): Cic.: Hor.
 
@@ -11905,7 +11905,7 @@ I.  A blot or stain on paper, etc.:
 2.  lĭtūra (prop. an erasure, q. v.): this b. will have been made by my tears, haec erit e lacrimis facta litura meis, Prop.: Ov.: v. SPOT. Phr.: a page covered with b.s, *pagina atramento commaculata.
 II.  Fig.: măcŭla, lābes: v. STIGMA, DISGRACE, BLEMISH.
 
-blotch: vārus, Cels.: Plin.
+blotch: vărus, Cels.: Plin.
 
 blotting books: lĭtūrārĭi, orum: Auson.
 
@@ -12132,7 +12132,7 @@ boat:
 2.  lintrĭculus (a small b.): Cic.
 3.  cymba (esp. in poet.): Hor.: Ov.: Cic.
 4.  scăpha (a light b.): they jumped overboard into the b., de navi desiluerunt in s., Pl.: the men-of-wars’ b.s, scaphae longarum navium, Caes.: a fishing-boat, s. piscatoria, Just.
-5.  nāvīcŭla: Cic.
+5.  nāvĭcŭla: Cic.
 
 boat-hook: *contus hāmatus.
 
@@ -12530,7 +12530,7 @@ bore (subs.):
 I.  That which bores: v. BORER, GIMLET.
 II.  A hole made by boring: fŏrāmen: v. HOLE. Phr.: the b. of a gun, *cava pars (cavum?) sclopeti.
 III.  One who wearies:
-1.  īneptus (the nearest word: cf. Cic.’s description of the ineptus, Or. 2, 4, 17): he is a b. and a bit of a brag, ineptus et jactantior hic paulo est, Hor. S. 1, 3, 49.
+1.  ĭneptus (the nearest word: cf. Cic.’s description of the ineptus, Or. 2, 4, 17): he is a b. and a bit of a brag, ineptus et jactantior hic paulo est, Hor. S. 1, 3, 49.
 2.  importūnus: v. DISAGREEABLE, UNAMIABLE.
 3.  ŏdiōsus: cf. TO BORE (fin.).
 4.  mŏlestus: v. TROUBLESOME: (and cf. Hor. S. 1, 3, 65).
@@ -13155,7 +13155,7 @@ breadfruit-tree: *artocarpus incisa.
 
 breadth:
 I.  Dimension from side to side: lātĭtūdo: the b. of a river, l. fluminis, Caes.: in b., in latitudinem, Caes.: a line is length without b., lineamentum est longitudo latitudine carens, Cic. Phr.: a finger’s b., digitus transversus, Cic.: a nail’s b., unguis t., Cic.: not to swerve a finger’s b. from anything, digitum transversum non discedere ab aliqua re, Cic.: same phrase without transversum in Cic.: see BROAD.
-II.  A portion of stuff composing a dress: plāgŭla: Varr.
+II.  A portion of stuff composing a dress: plăgŭla: Varr.
 III.  Fig.: of extensiveness of view: also of broad effects in painting: Phr.: his writings show great b. of view, *scripta ejus longe lateque prospicientis animi sunt: his paintings have elegance but want b., *scite quidem atque venuste (eleganter), sed nimia quadam subtilitate pingit.
 
 break (v.):
@@ -13245,7 +13245,7 @@ I.  To detach itself: expr. by pass. of verbs given under (A.), as, the stalk b.
 II.  To cease suddenly:
 1.  praecīdo, 3 (absol.): Cic.: v. TO CUT SHORT, STOP SHORT.
 2.  subsisto, stĭti, stĭtum, 3: she (lit. her tongue) broke off in the midst of her words, substitit in medios lingua sonos, Ov.
-3.  dēsĭno, sīvi and sĭi, sītum, 3 (with some qualifying word, as repente, subito): v. TO CEASE.
+3.  dēsĭno, sīvi and sĭi, sĭtum, 3 (with some qualifying word, as repente, subito): v. TO CEASE.
 (N.B.—The effect of the Eng. verb may sometimes be conveyed by the use of such a pluperfect as dixerat, finierat: comp. Ov. Met. 13, 123.)
 
 — open:
@@ -13525,7 +13525,7 @@ brick (subs.):
 2.  testa (earthenware in general: v. JAR): Cato: Vitr.
 
 brick (adj.):
-1.  lătĕrīcĭus: b. walls, l. muri, Caes.: b. shrines, l. cellae, Vitr.
+1.  lătĕrĭcĭus: b. walls, l. muri, Caes.: b. shrines, l. cellae, Vitr.
 2.  testācĕus: a b. structure, t. structura, Vitr.: Plin.
 
 brick-bat:
@@ -13551,7 +13551,7 @@ bridal (adj.):
 2.  prōnŭbus (poet.): a b. torch, p. flamma, Claud.
 Phr.: a b. veil, flammeum: Juv.: Plin.: a b. bed, gĕnĭālis lectus, Cic.; g. torus, Virg.: v. WEDDING.
 
-bridal-chamber: thălāmus: Virg.: Cat.
+bridal-chamber: thălămus: Virg.: Cat.
 
 bride:
 1.  nupta or nova nupta (just married): Ter.: Ov.
@@ -13836,7 +13836,7 @@ Phr.: to b. lovers together, amantes inter se facere convenas, Pl.
 I.  To cause to come to:
 1.  subdūco, 3: to b. up the triarii from the rearmost line, triarios ex postrema acie s., Liv.: to b. up the soldiers at quick march on to the hill, milites pleno gradu in collem s., Sall.
 2.  cōgo, cŏēgi, actum, 3: he brought up his slaves to the place of trial, ad judicium omnem suam familiam coegit, Caes.: the cavalry brought up the rear, equites agmen cogebant, Liv. Phr.: to b. up the rear, agmen claudere, Caes.
-II.  To train up: ēdūco, 1: v. TO EDUCATE.
+II.  To train up: ēdŭco, 1: v. TO EDUCATE.
 
 brink: margo, ĭnis, c.: v. EDGE, MARGIN. Phr.: he was brought to the b. of the grave, *minimum abfuit quin morte opprimeretur.
 
@@ -14491,7 +14491,7 @@ II.  To be inflamed with passion:
 burn at the end: praeūro, 3: stakes burnt (and so hardened) at the end, praeustae sudes, Caes.: a spear b. at the point, hasta praeusta, Liv.
 
 — down:
-1.  dēūro, 3: to b. down a village, vicum d., Liv.: to b. down the parapets of towers, pluteos turrium d., Caes.
+1.  dĕūro, 3: to b. down a village, vicum d., Liv.: to b. down the parapets of towers, pluteos turrium d., Caes.
 2.  exūro, 3: to b. down villages (completely), vicos ex., Cic.: v. TO BURN UP.
 3.  In pass. to be burnt down: dēflāgro, 1: the temple of Diana was burnt down, Dianae templum deflagravit, Cic.: Liv.
 
@@ -14956,8 +14956,7 @@ caged: căvĕātus: Plin.
 cairn: lapidum acervus.
 
 caisson: 
-I. A wooden frame used in bridge-building: arca: Vitr. 5, 
-12. 
+I. A wooden frame used in bridge-building: arca: Vitr. 5, 12.
 II. An ammunition waggon: *carrus ad bellicum apparatum portandum.
 
 caitiff: nĕbŭlo, scĕlestus: v. KNAVE.
@@ -15117,8 +15116,7 @@ I. To appeal to: esp. for help:
 2. cĭĕo, cīvi, cĭtum, 2 (to call any one’s name aloud): to c. on one’s master, herum c., Pl.: to c. upon one’s ancestors, majores suos c., Tac. 
 3. appello, 1 (v. TO APPEAL TO): whither shall I go, or whom shall I c. upon? quo accedam, aut quos appellem? Sall.: Cic. 
 II. To pay a short visit to: 
-1. convĕnio, vēni, ventum, 4 (with acc.): Balbus has got the gout so badly that he doesn’t wish to be c.’d upon, 
-B. tantis pedum doloribus afficitur ut se conveniri nolit, Cic.: Pl.: but the word is equally applicable to a meeting in the street or elsewhere: v. INTERVIEW. 
+1. convĕnio, vēni, ventum, 4 (with acc.): Balbus has got the gout so badly that he doesn’t wish to be c.’d upon, B. tantis pedum doloribus afficitur ut se conveniri nolit, Cic.: Pl.: but the word is equally applicable to a meeting in the street or elsewhere: v. INTERVIEW.
 2. intrŏeo, 4: to c. upon Cicero with the pretence of paying their respects to him, sicuti salutatum ad Ciceronem in., Sall. 
 3. vīso, 3: v. TO VISIT, GO TO SEE. 
 4. sălūto, 1 (strictly to salute; q. v.: hence, to pay a complimentary visit): Cic.: Virg.
@@ -15252,8 +15250,7 @@ calumny:
 
 calve: parĕre: v. TO BRING FORTH.
 
-calvinism: *calvinianismus: Morh. Poly. 1, 10, 
-35. (But the word should only be used in purely technical sense: and even then Calvini dogmata would usu. be preferable.)
+calvinism: *calvinianismus: Morh. Poly. 1, 10, 35. (But the word should only be used in purely technical sense: and even then Calvini dogmata would usu. be preferable.)
 
 calvinist: *calviniānus: Morh. l. c. (Better usu. Calvini sectator s. discipulus: v. FOLLOWER.)
 
@@ -15268,8 +15265,7 @@ camel: cămēlus: Cic.: Plin.: c. Bactrianus: Linn. Phr.: camel’s milk, cameli
 camelopard: cămēlŏpardălis, is, f.: Varr.: Plin.
 
 cameo: 
-1. imago ecty̆pa: Sen. Ben. 3, 
-26. 
+1. imago ecty̆pa: Sen. Ben. 3, 26.
 2. ectypa scalptura: Plin. 37, 10, 63.
 
 camera obscura: *cămĕra obscūra: M. L.
@@ -15304,8 +15300,8 @@ can (v.):
 
 canal: 
 1. fossa nāvĭgābĭlis: to excavate a c., f. navigabilem deprimere, Tac. (but f. facere is equally good Latin): or simply fossa: the c. of the Rhine, Rheni f., Cic. 
-2. nīlus or eurīpus (rare): v. CONDUIT. (N.
-B. Not canalis; which is a water-pipe or conduit.)
+2. nīlus or eurīpus (rare): v. CONDUIT.
+(N.B. Not canalis; which is a water-pipe or conduit.)
 
 canary-bird: *fringilla Canaria: Linn.
 
@@ -15353,7 +15349,7 @@ candidly:
 3. lībĕrē: v. FRANKLY. 
 4. ăpertē: v. OPENLY, UNDISGUISEDLY. Phr.: I was wont c. to acknowledge that I had been anxious to be praised by you, quod me abs te cupissem laudari, aperte atque ingenue confitebar, Cic.
 
-candied: *saccharo condĭtus.
+candied: *saccharo condītus.
 
 candle: 
 1. candēla (made from rushes, reeds, cords, etc.): to make tallow c.s, candelas sebare, Col. 
@@ -15361,8 +15357,7 @@ candle:
 3. cērĕus (a wax c.): Cic.: Sen. 
 4. cēra: v. TAPER.
 
-candlemas: *candēlaria (pl.); festum purificationis 
-B. Mariae; festum S. Mariae candelarum: Du Cange, s. v.
+candlemas: *candēlaria (pl.); festum purificationis B. Mariae; festum S. Mariae candelarum: Du Cange, s. v.
 
 candlestick: candēlābrum: Quint.: Plin.
 
@@ -15695,7 +15690,7 @@ carbonize: *in carbonium, (? carbonem) redigere.
 
 carbuncle: 
 I. A tumour: 
-1. fŭruncŭlus: Cels.: Plin. 
+1. fūruncŭlus: Cels.: Plin.
 2. carbuncŭlus: Cels. 
 II. A precious stone: carbuncŭlus: Plin.
 
@@ -15814,7 +15809,7 @@ caress (v.):
 
 caress (subs.):
 1.  blandīmentum (usu. in pl.): women’s c.s, muliebria b., Tac.
-2.  blandītĭa (usu. in pl.): women’s c.s, muliebres blanditiae, Liv.
+2.  blandĭtĭa (usu. in pl.): women’s c.s, muliebres blanditiae, Liv.
 3.  amplexus, ūs: v. EMBRACE.
 4.  (more usu.): expr. by part of verb: as, to present the neck (of a stag) for c.s, colla mulcenda praebere, Ov.: she refuses his c.s, *permulcentem s. palpantem (pectora, colla, etc.) aversatur: v. TO CARESS. To obtain a thing by c.s, eblandiri (rare): Cic.: TO WHEEDLE.
 
@@ -15924,7 +15919,7 @@ II.  A wheeled vehicle:
 2.  rhēda (four wheeled c.): Caes.: Hor.
 3.  carpentum (a two-wheeled c. esp. for ladies): Liv.: Ov.
 4.  pīlentum (an easy c. chiefly for ladies; by whom it was used on festival days): Liv.: Virg.
-5.  carrŭca (four wheeled travelling c.): Suet.: Plin.
+5.  carrūca (four wheeled travelling c.): Suet.: Plin.
 6.  pĕtorrĭtum (a four-wheeled c., of Gallic origin): Cic.
 III.  The cost of conveying: vectūra (= pretium vecturae): Pl.: Sen.
 IV.  Gesture, mien (q. v.): incessus, hăbĭtus, gestus.
@@ -16118,7 +16113,7 @@ cashier (v.):
 1. exauctōro, 1: Caesar c.’d the centurion and even banished him (for adultery), Caesar (i. e. Trajanus) centurionem exauctoravit, atque etiam relegavit, Plin. Ep.: Tac.: Suet. (But the verb is also used in the sense of to discharge a soldier who has served his time: q. v.) 
 2. cum ignominia dīmitto, mīsi, missum, 3 (stronger than 1): he c.’d the whole of the tenth legion, decimam legionem cum ignominia totam dimisit, Suet.
 
-casino: perh. conventīcŭlum: cf. Tac. A. 14, 15.
+casino: perh. conventĭcŭlum: cf. Tac. A. 14, 15.
 
 cask: cūpa: Caes.: Cic.: v. BARREL, TUB.
 
@@ -16262,7 +16257,7 @@ II.  A scourge (q. v.): flăgellum.
 
 catachresis:
 1.  ăbūsĭo: Cic.: Quint.
-2.  cătăchrēsis, is, f.: Quint.
+2.  cătachrēsis, is, f.: Quint.
 
 cataclysm: cătăclysmos: Varr.: Aug.
 
@@ -16379,7 +16374,7 @@ II.  Colloquially: nŭmĕrus: in the c. of invalids, numero aegrorum, Auct. B. A
 
 cater:
 1.  obsōno or obsōnor, 1. Pl.: Ter.
-2.  cibum or cibos suppeditare: Cic.
+2.  cĭbum or cibos suppeditare: Cic.
 
 caterer: obsōnātor: Pl.: Sen.
 
@@ -17852,7 +17847,7 @@ chimpanzee: (?) săty̆rus: Plin. 7, 2, 2 (med.).
 
 chin: mentum: Cic.: Plin.
 
-china (adj.): murrhīnus or murrĕus (it seems highly probable that by this term was denoted our “china:” v. Dict. Ant. p. 769 b.): a c. ladle, murrhina trulla, Plin.: c. cups, murrea pocula, Prop. (who with the looseness of poetical allusion, ascribes their manufacture to the Parthians: 4 (5), 5, 26): v. PORCELAIN.
+china (adj.): murrhĭnus or murrĕus (it seems highly probable that by this term was denoted our “china:” v. Dict. Ant. p. 769 b.): a c. ladle, murrhina trulla, Plin.: c. cups, murrea pocula, Prop. (who with the looseness of poetical allusion, ascribes their manufacture to the Parthians: 4 (5), 5, 26): v. PORCELAIN.
 
 china (subs.): 
 1.  murrha (the substance): Mart.
@@ -18296,7 +18291,7 @@ cite:
 I.  Legal: cĭto, vŏco; ēvŏco: v. TO SUMMON.
 II.  To quote (q. v.): laudo, prōfĕro, etc.
 
-cithern: cĭthăra: Virg.: Hor.: a player on the c., cīthărista (male), Cic.: cĭthăristrĭa (female), Ter.
+cithern: cĭthăra: Virg.: Hor.: a player on the c., cĭthărista (male), Cic.: cĭthăristrĭa (female), Ter.
 
 citizen:
 1.  cīvis, is, c.: no one can be a c. of two states, duarum civitatum c. esse nemo potest, Cic.: neither a c. nor a stranger, neque c., neque peregrinus, Cic.: the rights of c.s, civium jura, Cic.: all your fellow-c.s fear you, te metuunt omnes c. tui, Cic.: Hor.
@@ -18679,7 +18674,7 @@ II.  To adhere to: ădhaereo: v. TO ADHERE.
 
 cleavage: Phr.: to have an oblique or direct c. (of stones), *facile in obliquum, in rectum findi.
 
-cleaver: dōlābra: v. CHOPPER.
+cleaver: dŏlābra: v. CHOPPER.
 
 cleaving: fissio: Cic. (but more usu. expr. by verb).
 
@@ -19614,7 +19609,7 @@ colour (subs.):
 I.  A property of bodies: cŏlor, ōris, m.: c.s cannot exist without light, c. esse sine luce nequeunt, Lucr.: a white c., c. albus, Cic.: a fresh or lively c., c. vegetus, Plin.: a full or strong c., c. satur, Plin.: a faint c., c. dilutus, Plin. Very often of the natural hue of a healthy face: to come into the senate with a good fresh c. in the face, forti c. in senatum venire, Front. ad M. Caes.: natural c., c. verus, Ter.; as opp. to paint (c. fucatus, Hor.): to change one’s c., i. e. to turn pale, colores mutare, Hor.: Cic. (N.B. When color is used alone, it generally denotes a bright hue: as, nullus argento color est, Hor. Od. 2, 2, 1.) Adject.: of the same c., concŏlor, ōris (with dat.): the sea is of the same c. with the sands, pontus c. est arenis, Ov.: Virg.: of a different c., discŏlor, ōris (also with dat.): Cic.: Ov.: of many c.s, multĭcŏlor: Plin.: Apul.: of changing or varied c.s, versĭcŏlor: Cic.: Virg.
 II.  A pigment:
 1.  pigmentum: Cic.: Plin.
-2.  cŏlor: to lay on various c.s, varios inducere c., Hor.: Plin.: c.s which are natural or artificial, c. qui nascuntur, finguntur s. fiunt, Plin.: Vitr.: oil c.s, c. oleo temperati atque mixti, cf. Vitr. 7, 14, 1. Hence fig. of the peculiar complexion of a work of genius: Hor. A. P. 86. Phr.: to depict anything in its true c.s, *aliquid lineamentis suis fideliter s. exacte describere; alicujus rei verum exprimere imaginem: to depict anything in lively c.s, aliquid varie oratione pingere, Cic. Att. 1, 14, 4: to depict a crime in the blackest c.s, crimen atrociter, atrocissime describere, cf. Tac. A. 13, 19: to give an unfavourable c. to a thing, i. e. put a bad construction upon it, aliquid sinistre interpretari, cf. Tac. Agr. 5.
+2.  cŏlor: to lay on various c.s, varios inducere c., Hor.: Plin.: c.s which are natural or artificial, c. qui nascuntur, finguntur s. fiunt, Plin.: Vitr.: oil c.s, c. oleo temperati atque mixti, cf. Vitr. 7, 14, 1. Hence fig. of the peculiar complexion of a work of genius: Hor. A. P. 86. Phr.: to depict anything in its true c.s, *aliquid lineamentis suis fideliter s. exacte describere; alicujus rei veram exprimere imaginem: to depict anything in lively c.s, aliquid varie oratione pingere, Cic. Att. 1, 14, 4: to depict a crime in the blackest c.s, crimen atrociter, atrocissime describere, cf. Tac. A. 13, 19: to give an unfavourable c. to a thing, i. e. put a bad construction upon it, aliquid sinistre interpretari, cf. Tac. Agr. 5.
 III.  Pretext (q. v.): spĕcies, praetextus.
 IV.  In pl. only: the flag or standard of a body of troops (q. v.): signum, vexillum.
 
@@ -22190,7 +22185,7 @@ contest (subs.):
 5.  pugna: v. COMBAT: a legal c., forensis p., Quint.
 6.  dīmĭcātio (usu. of a general engagement): Liv.: a c. for life, vitae d., Cic.
 7.  Mars, tis (poet. and fig.): a legal c., M. forensis, Ov.
-8.  contrōversia: v. DISPUTE. Phr.: to maintain a c., sto, stĕti, stātum, 1: to maintain a hand to hand c., cominus stare, Caes.: at first they maintained the c. not unequally, primo haud impari stetere acie, Liv. Fig.: when we were maintaining the c. very successfully in the senate, cum in senatu pulcherrime staremus, Cic.
+8.  contrōversia: v. DISPUTE. Phr.: to maintain a c., sto, stĕti, stătum, 1: to maintain a hand to hand c., cominus stare, Caes.: at first they maintained the c. not unequally, primo haud impari stetere acie, Liv. Fig.: when we were maintaining the c. very successfully in the senate, cum in senatu pulcherrime staremus, Cic.
 
 contested (as adj.): ambĭguus, dŭbius, contrōversus: v. DISPUTED, DOUBTFUL.
 
@@ -22955,7 +22950,7 @@ copper-snake: cŏlŭber chersĕa, Linn.
 
 copper-stone: lapis aerōsus: Plin.
 
-copper-wire: fīlum aeneum (?).
+copper-wire: filum aeneum (?).
 
 copper-worm: tĕrēdo, ĭnis, f.: Plin.
 
@@ -23300,7 +23295,7 @@ I.  Decomposed: putrĕfactus, pūtrĭdus, pŭter, corruptus: v. ROTTEN.
 II.  In moral sense:
 1.  corruptus: used both as part. and adj.: Sall.: Cic.
 2.  incestus, impūrus: v. IMPURE.
-3.  inquīnātus: v. POLLUTED.
+3.  inquĭnātus: v. POLLUTED.
 III.  Accessible to bribery: vēnālis, e: v. VENAL: also nummārius: Cic.
 IV.  Not genuine (as a text), or debased (as language): corruptus, dēprāvātus: to alter and mend c. passages, depravatis locis veterum scriptorum mederi, Ruhnk. ap. Kr.: a passage evidently c., locus manifesto vitiatus, Blomf.: somewhat c., cui subest quaedam corruptela, id.
 
@@ -23692,7 +23687,7 @@ Phr.: to direct one’s c. towards, pĕto (with acc.): v. MAKE FOR, GO TO: to ru
 II.  Stated and orderly method of proceeding: esp. in phr., in due course: ordĭnātim: to canvass for honours (offices) in the commonwealth in due c., honores ordinatim petere in republica, Cic.: so also, ex ordine, per ordinem, in ordine: each according to his precedence in age and rank gave his opinion in due c., ut quisque aetate et honore antecedebat, ita sententiam dixit ex ordine, Cic.: v. ORDER (in). Out of c., extra ordinem: to decree a province to any one out of c., extra ord. decernere provinciam alicui, Cic.: the act of going through all public offices in due c., decursus honorum, Cic.
 III.  Plan or regulated proceeding:
 1.  rătio, ōnis, f.: to resolve on a certain c., r. instituere, Pl.: more usu., r. inire, Caes.: to abandon a c., r. omittere, Caes.: my c. in speaking is accustomed to be as follows, mea r. in dicendo haec esse solet, Cic.
-2.  consĭlium: nor do I know what c. now to take, neque quid nunc consilî capiam scio, Ter.: Cic.: v. PLAN.
+2.  consĭlium: nor do I know what c. now to take, neque quid nunc consili capiam scio, Ter.: Cic.: v. PLAN.
 3.  instĭtūtum (a course resolved upon, deliberately adopted): to follow one’s own c., instituto suo uti, Caes.: Cic.
 Phr.: to let a person take his own c., *permittere alicui ut ad arbitrium suum, ad libidinem suam agat, cf. supr. (I., fin.).
 IV.  The place where a race is run: circus, spătium: v. RACE-COURSE.
@@ -24397,7 +24392,7 @@ crime:
 6.  flāgĭtium: i. e. a shameful deed: as adultery: cf. Tac. Ger. 12. (N.B. Not crimen, except in poet.: the meaning of which is a criminal charge.) Phr.: to commit many abominable c.s, multa nefarie committere, Cic.: the c.s which you have committed, quae tu commisisti, in te admisisti: v. TO COMMIT.
 
 criminal (adj.):
-I.  In moral sense: contrary to human or divine law: nĕfărius, scĕlestus, făcĭnŏrōsus: v. GUILTY, WICKED.
+I.  In moral sense: contrary to human or divine law: nĕfārius, scĕlestus, făcĭnŏrōsus: v. GUILTY, WICKED.
 II.  Technically: belonging to criminal procedure: Phr.: a c. charge, crīmen, accūsātio: to accuse any one on a c. charge, aliquem arguere crimine aliquo, Cic.: v. TO ACCUSE, ACCUSATION. (Criminalis in purely legal writing “non solum in criminali causa sed etiam in pecuniaria,” Imp. Cod. ap. Forc.) A c. trial, judicium puniendi maleficii causâ, as opp. to j. distrahendae controversiae causâ, Cic. Caec. 2, 6: to commence c. proceedings against any one, aliquem reum facere, in reos referre: v. ACCUSE: (a treatise) on c. law, *de jure publico, R. and A. (but the expression is too general: better *de eo jure quod in maleficiis puniendis versatur: or in technical writing, de jure criminali).
 III.  In special phr. c. conversation, ădultĕrium: v. ADULTERY.
 
@@ -25720,7 +25715,7 @@ cutting (subs.):
 I.  The act:
 1.  sectio: c. and dividing, s. et partitio, Gell. Esp. medical: Plin.
 2.  sectūra (rare): of precious stones, Plin.: Varr.
-3.  caesŭra: of trees, Plin.
+3.  caesūra: of trees, Plin.
 4.  caesio (= caesura, supr.; but rare): Col.
 5.  ampŭtātio: v. PRUNING.
 6.  consectio (c. to pieces): Cic.
@@ -25761,7 +25756,7 @@ cynicism: dūrĭtia, importūnĭtas, ĭnhūmānĭtas: v. CHURLISHNESS, HARSHNESS
 
 cynosure: cy̆nŏsūra: Poet. ap. Cic.: Ov.
 
-cypress: cupressus, i, f. (abl. sometimes in u): the gloomy c., atra, feralis c., Virg.; funebris, invisa, Hor. Adj. cupressĭnus, cupresseus: statues made of c.-wood, cupressea signa, Liv.: a grove of c.-trees, cupressētum, Cato: Cic.: c.-bearing, cūpressĭfer: Ov.
+cypress: cupressus, i, f. (abl. sometimes in u): the gloomy c., atra, feralis c., Virg.; funebris, invisa, Hor. Adj. cupressĭnus, cupresseus: statues made of c.-wood, cupressea signa, Liv.: a grove of c.-trees, cupressētum, Cato: Cic.: c.-bearing, cŭpressĭfer: Ov.
 
 D.
 
@@ -26192,7 +26187,7 @@ dauber: i. e. a bad painter: pictor malus, Cic.: or perh. tīro, which is used a
 daughter:
 1.  fīlia (dat. and abl. pl., often filiabus): Cic.: Hor. (passim). Fig.: d. of a forest of renown (epith. of a ship), silvae f. nobilis, Hor. Dimin. fīliŏla, a little or dear d., Cic.
 2.  nāta (gnāta): poet.: the eldest of Priam’s d.s, maxima natarum Priami, Virg. Also used in its original sense as part., when it takes an abl.: v. BORN. Sometimes a prep. is used, as, d. of Cecrops, de Cecrope nata, Ov.
-3.  In the case of proper names expressed by patronymic (poet.): as d. of Epimetheus, Epimethis, ĭdos, Ov.: of Perseus, Persēĭs, Cic.
+3.  In the case of proper names expressed by patronymic (poet.): as d. of Epimetheus, Epimethis, ĭdos, Ov.: of Perseus, Persēïs, Cic.
 Phr.: d. of Night, Nocte sata, Virg.: which might be expr., quae matre Nocte est, Hor.: Cic.: also by the poets progenies is sometimes used: v. OFFSPRING: to be delivered of a d., puellam parere, Ter.
 
 daughter-in-law: nŭrus, ūs, f.: Virg.: Cic. (The word is also used in wider sense, a young married woman: Virg.)
@@ -26461,7 +26456,7 @@ I.  Lit.: (of coin):
 1.  ădultĕro, 1 (gen. term for any kind of adulteration: q. v.).
 2.  misceo, 2: v. TO ALLOY (I.).
 II.  Fig.: to lower the character of anything:
-1.  dēhŏnesto, dēdĕcŏro: v. TO DISGRACE, DEGRADE.
+1.  dĕhŏnesto, dēdĕcŏro: v. TO DISGRACE, DEGRADE.
 2.  dēmitto, mīsi, missum, 3: Cic.: to d. oneself to flattery, ad adulationem demitti, Tac.: v. TO CONDESCEND.
 
 debasing (adj.): turpis, e (or disgraceful): d. luxury, t. luxus, Juv.
@@ -28111,7 +28106,7 @@ dentist: *dentium medicus.
 
 dentistry: *dentium medicīna, ars medica.
 
-dentition: dentĭtio: Plin. Phr.: to aid slow d. of children, pueros tarde dentientes adjuvare, Plin.
+dentition: dentītio: Plin. Phr.: to aid slow d. of children, pueros tarde dentientes adjuvare, Plin.
 
 denudate
  denude }
@@ -28257,7 +28252,7 @@ depilatory (subs.):
 1.  psīlothrum: to compound a d., p. conficere, Plin. 32, 10, 47: to use as a d., pro p. uti, Plin.
 2.  drōpax, ăcis, m.: you make your face smooth and bald with d.s, psilothro faciem levas et dropace calvam, Mart. 3, 74. Phr.: (to use) as a d., *ad capillorum defluvia facienda: to apply a d. to any one, dropacare, Octav. Hor. in Forcell.
 
-depilous: dēpĭlis, dēpīlātūs; căpillis cărens: v. BALD, HAIRLESS.
+depilous: dēpĭlis, dēpĭlātūs; căpillis cărens: v. BALD, HAIRLESS.
 
 depletion: sanguinis detractio, missio: v. BLOOD-LETTING. Phr.: to use d., sanguinem deplere, Plin.
 
@@ -29169,7 +29164,7 @@ II.  To separate; esp. to alienate:
 1.  disjungo, xi, ctum, 3: Caesar has d.’d Pompey from me, Caesar Pompeium a mea familiaritate disjunxit, Cic.: to d. ourselves from the body, d. nos a corporibus, Cic.
 2.  sējungo, 3: v. TO SEPARATE.
 3.  dīvello, 3 (implying force): to d. wisdom from pleasure, sapientiam a voluptate d., Cic.
-4.  distrăho, xi, ctum, 3 (stronger than disjungo; weaker than divello): why should I try to d. him (Pompey) from him (Caesar), quid ego illum ab eo d. coner? Cic.
+4.  distrăho, xi, ctum, 3 (stronger than disjungo; weaker than divello): why would I try to d. him (Pompey) from him (Caesar), quid ego illum ab eo d. coner? Cic.
 5.  rĕmŏveo, āmŏveo, 2: v. TO REMOVE.
 6.  āvŏco, 1: to d. philosophy from mysterious subjects, philosophiam a rebus occultis a., Cic.: to d. any one from (intimacy with) another, aliquem ab alicujus conjunctione a., Cic.
 III.  To part off a certain number of soldiers: perh. dēlĭgo, 3: v. TO PICK OUT, SELECT. (But usu. mitto, to send, may suffice.)
@@ -30020,7 +30015,7 @@ dijudicate: jūdĭco, dījūdĭco, 1: v. TO DECIDE.
 
 dike:
 I.  A ditch: fossa: v. DITCH.
-II.  A mound of earth: agger, ēris, m.: v. MOUND.
+II.  A mound of earth: agger, ĕris, m.: v. MOUND.
 III.  A stone fence: mācĕria: v. FENCE, WALL.
 
 dilacerate: lănio, lăcĕro: v. TO LACERATE.
@@ -32761,7 +32756,7 @@ divest:
 I.  Lit.: to deprive of clothes or armour: nūdo, spŏlio, 1 (with acc. and abl.), dētrăho, 3 (with acc. and dat.): v. TO STRIP.
 II.  To take away an office: abrŏgo, 1: v. TO DEPOSE (see also inf. 4).
 III.  Fig. (the usual sense): to d. oneself of, i. e. to lay aside, banish from the mind; to give up (an office):
-1.  exuo, ī, ūtum, 3 (with acc. of that which is laid aside): to d. oneself of antiquated fashions, antiquos mores ex., Liv.; of all human feeling, omnem humanitatem ex., Cic.
+1.  exuo, i, ūtum, 3 (with acc. of that which is laid aside): to d. oneself of antiquated fashions, antiquos mores ex., Liv.; of all human feeling, omnem humanitatem ex., Cic.
 2.  pōno, pŏsui, pŏsĭtum, 3 (esp. poet.): v. TO LAY ASIDE.
 3.  dēpōno, 3: v. TO LAY DOWN.
 4.  abdĭco, 1 (of civil offices): to d. oneself of an office, ab. se magistratu, Cic.: v. TO ABDICATE, RESIGN. Phr.: I cannot d. myself of that opinion, *nullo modo illam opinionem (sententiam) a me depellere possum (the same may be expr. by exuo: mihi quidem ex animo exui non potest, Cic. in R. and A.): see also TO GET (rid of).
@@ -35673,7 +35668,7 @@ effusion: effūsio (the act of pouring out): Cic. Chiefly in phr., e. of blood, 
 
 eft: lăcerta: v. NEWT.
 
-egg (subs.): ōvum: to lay e.s, ova parere, Cic.: Plin.; o. ponere, Ov.; o. gignere, Cic.; o. edere, Col.: to incubate e.s, o. incubare, Varr.; to hatch them, o. eniti, Col.: a fresh e., *o. recens or recens partum: a wind-e., o. irrĭtum or urīnum, Plin.: the white of an e., ovi albumen, Plin.; ovi album, Cels.; ovi albus liquor, Col.: the yolk of an e., ovi vitellus, Cels.; also vitellus alone, Hor.: the yolks of five pigeons’ e.s, lutea ex ovis quinque columbarum, Plin.: an e. boiled hard, o. durum, Apic.; o. induratum or duratum in aqua, Plin. Phr.: teach your grandmother to suck e.s, sus Minervam (sc. docet), ut aiunt, Cic. Acad. 1, 4, fin.: malleum sapientiorem scilicet esse manubrio, Pl. Epid. 3, 4, fin.: *vitulus in fabula, cf. Phaedr. 5, 10.
+egg (subs.): ōvum: to lay e.s, ova parere, Cic.: Plin.; o. ponere, Ov.; o. gignere, Cic.; o. edere, Col.: to incubate e.s, o. incubare, Varr.; to hatch them, o. eniti, Col.: a fresh e., *o. recens or recens partum: a wind-e., o. irrĭtum or urĭnum, Plin.: the white of an e., ovi albumen, Plin.; ovi album, Cels.; ovi albus liquor, Col.: the yolk of an e., ovi vitellus, Cels.; also vitellus alone, Hor.: the yolks of five pigeons’ e.s, lutea ex ovis quinque columbarum, Plin.: an e. boiled hard, o. durum, Apic.; o. induratum or duratum in aqua, Plin. Phr.: teach your grandmother to suck e.s, sus Minervam (sc. docet), ut aiunt, Cic. Acad. 1, 4, fin.: malleum sapientiorem scilicet esse manubrio, Pl. Epid. 3, 4, fin.: *vitulus in fabula, cf. Phaedr. 5, 10.
 
 egg on (v.): (colloq.): impello, incĭto: v. TO INSTIGATE, IMPEL.
 
@@ -38619,7 +38614,7 @@ evil-speaking (adj.): mălĕdĭcus, comp. maledīcentior, sup. maledīcentissimu
 evil-speaking (subs.):
 1.  mălĕdīcentia (as habit): constant e., assidua m. [et probra], Gell. 3, 3, fin.
 2.  mălĕdicta, orum (abuse as uttered): v. REVILING, ABUSE.
-(N.B.  Not calumnia: v. CALUMNY.)
+(N.B. Not calumnia: v. CALUMNY.)
 
 evince:
 1.  praesto, 1: v. TO DISPLAY.
@@ -38683,7 +38678,7 @@ I.  The act:
 3.  sŭperjectio (comp. preced. art. 1): hyperbole is a tasteful kind of e., est hyperbole decens veri s., Quint. 8, 6, 67: to indulge tasteless e., *insulsae [ac parum decenti] veri s. indulgere.
 4.  (also rhetor.) veritatis superlatio et trajectio, Cic. de Or. 3, 53, 203: Quint. 9, 2, 3.
 II.  The statement which partakes of e.: Phr.: the number is an absurd e., *numerus ridiculum in modum auctus est: falsehoods, true statements, and e.s, falsa, vera, majora vero, Tac.: a rhetorical e., superjectio veri, Quint.: see also (I.).
-(N.B.  Exaggeratio in Gell. 13, 24, med., is accumulation of synonymous terms for rhetorical effect.)
+(N.B. Exaggeratio in Gell. 13, 24, med., is accumulation of synonymous terms for rhetorical effect.)
 
 exalt:
 I.  Lit.: to lift up: tollo, extollo, etc.: v. TO RAISE, LIFT UP.
@@ -40795,7 +40790,7 @@ II.  Fig., esp. in pl., charms:
 
 fascine:
 1.  crātes, is, f.: to cover with f.s, cratibus consternere, Caes.
-2.  fascīna: v. FAGOT.
+2.  fascina: v. FAGOT.
 3.  virgarum, sarmentorum, stramentorum, fascis: they placed f.s in front of the line, f. stramentorum atque virgultorum ante aciem collocaverunt, Hirt. B. G.
 4.  sarmentum, virgultum, in pl.: they collected bundles of brushwood (for fascines) to fill the trenches with, sarmenta et virgulta collegerunt, quibus fossas complerent, Caes.
 
@@ -41119,7 +41114,7 @@ favoured (adj.):
 2.  grātus: v. FAVOURITE.
 Phr.: O highly f. husbandmen, knew they but their happiness, O fortunatos nimium, sua si bona norint, agricolas! Virg.: and no more f. youth flung his arms round thy fair neck, nec quisquam potior brachia candidae cervici juvenis dabat, Hor. Od. 3, 9, 2: f. of the gods, non sine dis, Hor. Od. 3, 4, 20; cui deorum munere aliquid datum est, Plin. Ep. 6, 16, 3.
 
-favourer: fautor (fāvĭtor, archaicé), ōris, m.; and fautrix, īcis, f.: Sall.: Hor.: may often be expressed by faveo or its synonyms: v. TO FAVOUR.
+favourer: fautor (făvĭtor, archaicé), ōris, m.; and fautrix, īcis, f.: Sall.: Hor.: may often be expressed by faveo or its synonyms: v. TO FAVOUR.
 
 favourite (subs. and adj.):
 1.  acceptus (acceptable to): a very f. slave, servus acceptissimus, Pl.: he was by far the greatest f. with the soldiers, longe ante alios (erat) acceptissimus militum animis, Liv.: one who was such a f. with his countrymen, homo tam ac. popularibus, Sall.
@@ -42498,7 +42493,7 @@ fishing (subs.):
 2.  piscātio: Ulp. Dig.
 3.  expr. by inf. of piscor: nets that wear well in f., retia in piscando durantia, Plin.: v. TO FISH.
 
-fishing-boat: hŏrĭa: Pl.: Gell. Dimin. horiola, Pl. [Also piscatoria navis, Caes. B. C. 2, 4.]
+fishing-boat: hŏria: Pl.: Gell. Dimin. horiola, Pl. [Also piscatoria navis, Caes. B. C. 2, 4.]
 
 fishing-frog: rana piscatrix: Plin.
 
@@ -44215,7 +44210,7 @@ N.B.—Former and latter are often expr. by ille....hic, or hic....ille: as, Cae
 
 formerly:
 1.  anteā (at some particular past time): if it was f. unknown, it has lately been ascertained, si antea fuit ignotum, nuper est cognitum, Cic. Off. 2, 7, 23: a man both praised f., and at this time deserving of praise, vir et a. laudatus, et hoc tempore laudandus, Cic. Phil. 10, 6, 13: there was f. a time, fuit a. tempus, Caes.
-2.  antĕhac (before this present time): you salute me more kindly now than f., magis me benigne nunc salutas quam antidhac (archaicê), Pl.: f. we could at least hope; now even that is taken from us, a. sperare saltem licebat; nunc etiam id ereptum est, Cic. Fam. 12, 23, med.
+2.  antĕhac (before this present time): you salute me more kindly now than f., magis me benigne nunc salutas quam antidhac (archaicé), Pl.: f. we could at least hope; now even that is taken from us, a. sperare saltem licebat; nunc etiam id ereptum est, Cic. Fam. 12, 23, med.
 3.  ălĭquando (at some time, past or future): v. ONCE, SOMETIME.
 4.  ōlim (in olden time: less freq. used of the future: esp. in the poets): so people f. spoke, sic o. loquebantur, Cic. de Or. 2, 43, 183: Ter.
 5.  quondam (also used of the future by the poets): the Roman people was f. deemed most lenient to its enemies, P. R. quondam in hostes lenissimus existimabatur, Cic. R. Am. 53, 154: v. ONCE.
@@ -45192,7 +45187,7 @@ B.  expr. by a case without prep.:
 (b).  after a verb of separation (rare and poet.): released f. toil, solutus operum, Hor. Od. 3, 17, 16: cease f. complaints, desine querelarum, Hor. Od. 2, 9, 17: Pl.
 C.  by an adv. of place:
 1.  the advv. formed from demonstrative prons. and other words, to denote the place f. which: as, f. this place (where I am), hinc: f. that place (where you are), istinc: f. that place (yonder), illinc: f. the said place, inde: cf. Cic. Att. 7, 21, init., eo die ego Capua discessi et mansi Calibus. Inde has literas dedi: f. what place, unde (v. L. G. p. 88, 3): v. HENCE, THENCE, WHENCE. From all sides, undique, Cic.: Virg.: f. within, without, intrinsecus, extrinsecus, Cic. (v. WITHIN, WITHOUT): f. the foundations, funditus, Cic. (v. FOUNDATION): f. afar, procul. (v. FAR.)
-2.  the adv. of time; esp. inde, f. that time: all along f. the beginning of this empire, jam inde a principio hujus imperii, Cic. prov. cons. 13, 33: f. his very cradle, jam inde ab incunabulis, Liv. 4, 36, fin.
+2.  the advv. of time; esp. inde, f. that time: all along f. the beginning of this empire, jam inde a principio hujus imperii, Cic. prov. cons. 13, 33: f. his very cradle, jam inde ab incunabulis, Liv. 4, 36, fin.
 Miscell. phr.: to increase f. day to day, in (singulos) dies crescere, Cic. (v. DAILY): to go round f. tent to tent, tentoria circumire, Tac. Ann. 1, 28, med.: f. family to family, per familias (e. g. circumire), Pl. Truc. 2, 4, 56: f. district to district, per regiones, Col. 3, 21, init.: cf. per domos invitati, Liv. 1, 9, med.: I shall be obliged to you to congratulate your wife f. me, gratum mihi feceris si uxori tuae meis verbis eris gratulatus; Cic. Fam. 15, 8: Liv.: to hinder a person f. doing anything, aliquem prohibere, deterrere quominus, with subj.: v. TO HINDER, DETER, etc. (v. L. G. § 463).
 
 front (subs.): i. e. the fore part of anything:
@@ -46632,7 +46627,7 @@ Phr.: (Caesar) when he had got ahead on the road to Dyrrachium, praeoccupato iti
 — away: aufŭgio, effŭgio, 3: v. TO ESCAPE.
 
 — back:
-I.  Trans.: rĕcĭpio, rĕcūpĕro: v. TO RECOVER.
+I.  Trans.: rĕcĭpio, rĕcŭpĕro: v. TO RECOVER.
 II.  Intrans.: rĕdeo, revertor: v. TO RETURN.
 
 — (the) better of: sŭpero, 1: v. TO OVERCOME.
@@ -46677,7 +46672,7 @@ Phr.: to g. out of a chariot, descendere e curru, Suet. (v. TO DISMOUNT): to g. 
 — ready: păro, 1: v. TO PREPARE.
 
 — rid of:
-1.  tollo, sustūli, sublatum, 3 (esp. by violent means): he might very easily be got rid of, perfacile de medio tolli posse, Cic. R. Am. 8, 20: Her.
+1.  tollo, sustŭli, sublatum, 3 (esp. by violent means): he might very easily be got rid of, perfacile de medio tolli posse, Cic. R. Am. 8, 20: Her.
 2.  āmŏveo, mōvi, tum, 2 (remove out of the way): to g. rid of a witness, testem a se a., Ter. Hec. 4, 4, 72.
 3.  āmōlior, 4 (implying difficulty): until he could g. rid of his wife, donec uxorem amoliretur, Tac. H. 1, 13. See also TO GET QUIT OF.
 
@@ -47949,7 +47944,7 @@ I.  One exercising supreme power:
 2.  rector: v. RULER.
 II.  One exercising delegated authority:
 1.  proconsul, ŭlis (in Cic. separately, pro consule): i. e. the g. of a Roman province; under the emperors of a senatorian province: Tac.: Sall. fr.: v. PROCONSUL.
-2.  lĕgātus (the g. of an imperial province): Tac. Ann. 12, 40 (“at Caesar cognita morte legati ne provincia sine rectore foret”): Suet.
+2.  lēgātus (the g. of an imperial province): Tac. Ann. 12, 40 (“at Caesar cognita morte legati ne provincia sine rectore foret”): Suet.
 3.  prōcūrātor (of a smaller province, a division of a province): Pontius Pilate the g., P. Pilatus p., Tac. Ann. 15, 44.
 4.  praefectus (esp. the g. of Egypt): pr. Aegypti, Suet. Vesp. 6: Ulp.: applied to the Persian satraps, e. g., pr. Lydiae, Ioniae, totiusque Phrygiae, Nep. Dat. 2, fin. (The best word for a modern g. of a country or province.)
 5.  sătrăpes, is; pl. satrapae (Persian title for viceroy): v. SATRAP.
@@ -48939,7 +48934,7 @@ I.  To increase by g.ing:
 3.  ădŏlesco, lēvi, ădultum, 3 (to g. to maturity): an herbaceous verdure which g.s gradually, viriditas herbescens, quae sensim a., Cic. Sen. 15, 51: until the hair should g., quoad capillus adolesceret, Gell. 17, 9, fin.: to g. in size or thickness, a. in amplitudinem, crassitudinem, Plin.
 4.  nascor, nātus, 3 (to be produced: of vegetables): mistletoe g.s upon the fir, viscum in abiete n., Plin. 16, 44. 93: (the branch) on which the grapes g., unde n. uvae, Varr. R. R. 1, 31, init.: hazels g. from slips, plantis coryli n., Virg. G. 2, 65.
 5.  prōmitto, mīsi, missum, 3 (with pron. refl. or as pass. = to shoot up): nor does any tree g. more rapidly, nec ulla arborum avidius se p., Plin. 16, 26, 44. Also act. = to let g., esp. to allow to g. long or wild: to let boughs g. longer, ramos longius p., Col. 5, 6, ad init.: to let the hair or beard g. long, capillum, barbam, p., Liv. 6, 16. Simly, immitto, 3: that vine is let g. without pruning for producing grapes, ea vitis immittitur ad pariendas uvas, Varr. R. R. 1, 31: Virg. Aen. 3, 593. Phr.: the place where frankincense g.s, ubi tus gignitur, Pl. Trin. 4, 2, 89: everything which g.s in the earth, omnia quae terra gignit, Cic. N. D. 1, 2, 4: v. TO PRODUCE.
-II.  To become: fīo, factus, fīĕri: v. TO BECOME. (N.B.—To grow with an adj. may often be expr. by an incept. verb: e. g. to g. light, lūcesco, lūcisco; to g. black, white, green, nigresco, albesco, viresco: see the respective adjj.)
+II.  To become: fīo, factus, fĭĕri: v. TO BECOME. (N.B.—To grow with an adj. may often be expr. by an incept. verb: e. g. to g. light, lūcesco, lūcisco; to g. black, white, green, nigresco, albesco, viresco: see the respective adjj.)
 B.  Trans.:
 I.  To cultivate: sĕro, sēvi, sătum, 3: g. no tree in preference to the sacred vine, nullam sacra vite prius severis arborem, Hor. Od. 1, 18, 1: the mistletoe is incapable of being g.n in any way, viscum omnino satum nullo modo nascitur, Plin. 16, 44, 93 v. TO CULTIVATE, PLANT.
 II.  To suffer to grow; e. g. hair: prōmitto, immitto, 3: v. supr. A (5).
@@ -51100,7 +51095,7 @@ hen-house: gallīnārium: Col. 8, 3, init. (who has the pl.).
 
 hen-pecked (part. adj.): Phr.: a h. husband, perh. maritus uxori obnoxius: cf. Ter. Hec. 3, 1, 22; cui uxor imperat, leges praescribit, jubet, vetat, quod videtur: cf. Cic. Par. 5, 2, init. (R. and A.).
 
-hen-roost: tăbūlāta, orum (sc. ornithonis, gallinariorum: the roosting place rising step by step: cf. scala gallinaria, Cels. 8, 15, med.): Col. 8, 3: Varr. 3, 5, ad init. Or perh. perticae: cf. Col. l. c.
+hen-roost: tăbŭlāta, orum (sc. ornithonis, gallinariorum: the roosting place rising step by step: cf. scala gallinaria, Cels. 8, 15, med.): Col. 8, 3: Varr. 3, 5, ad init. Or perh. perticae: cf. Col. l. c.
 
 hepatic: hēpătĭcus: Plin. (Cels. has the Gk. form, ἡπατικόν· 4, 8, init.).
 
@@ -52885,7 +52880,7 @@ hundred-fold (adj. and subs.):
 3.  centŭplus (very rare): Vulg. Luc. viii. 8.
 Phr.: to yield a h., cum centesimo efficere (v. -FOLD).
 
-hundred-footed: centīpes, ĕdis: Plin.
+hundred-footed: centĭpes, ĕdis: Plin.
 
 hundred-handed: centĭmănus: Hor.: Ov.
 
@@ -53287,7 +53282,7 @@ idiocy: v. IDIOTCY.
 
 idiom:
 1.  proprĭĕtas linguae [e. g. Latinae, Graecae]: Charis. 5, p. 256, fin.: Kr.
-2.  ĭdiōma, ātis, n. (dat. and abl., -is or -ibus): as Gram. t. t.: Charis. l. c.: defined as, quae pro nostro more efferimus, et non secuti Graecos; quae proprietate linguae Latinae dicuntur, id. l. c.
+2.  ĭdiōma, ătis, n. (dat. and abl., -is or -ibus): as Gram. t. t.: Charis. l. c.: defined as, quae pro nostro more efferimus, et non secuti Graecos; quae proprietate linguae Latinae dicuntur, id. l. c.
 3.  consuētūdo: Charis. l. c. p. 257.
 Phr.: these are Greek i.s, haec propria sunt Graeci sermonis, Kr.: *a Graecis haec ratio dicendi est deducta. (N.B.—Not idiotismus: v. Lat. Dict. s. v.)
 
@@ -53873,7 +53868,7 @@ Phr.: i.d in business, totus in negotiis, cf. Hor. S. 1, 9, 2; negotiis distentu
 
 immersion: immersio: Arn. (Or expr. by ger.: v. TO IMMERSE.)
 
-inmesh: implĭco, impĕdĭo: v. TO ENTANGLE.
+inmesh: implĭco, impĕdio: v. TO ENTANGLE.
 
 immigrant: advĕna (a new-comer): Cic. Or expr. by verb: v. foll. art.
 
@@ -56939,7 +56934,7 @@ II.  To impart:
 4.  incŭtio, ssi, ssum, 3 (with ref. to any sudden emotion: same constr. as preced., but less freq.): to i. any one with great fear, alicui magnum metum inc., Coel. in Cic. Fam. 8, 4, 1: fear is i.d by danger, timor incutitur ex periculis, Cic. de Or. 251, extr.
 5.  impleo, compleo, 2: v. TO FILL (III.).
 
-inspired (part. adj.): afflātus, instinctus (only of persons): inspĭrātus (Vulg.): v. TO INSPIRE (I.). Sometimes furens, furibundus, may serve, as the so-called inspiration of paganism was frenzied: cf. Virg. Aen. 6, 100, ea frena furenti concutit Apollo, i. e. on the inspired Sibyl: cf. also Cic. Div. 1, 2, 4.
+inspired (part. adj.): afflātus, instinctus (only of persons): inspīrātus (Vulg.): v. TO INSPIRE (I.). Sometimes furens, furibundus, may serve, as the so-called inspiration of paganism was frenzied: cf. Virg. Aen. 6, 100, ea frena furenti concutit Apollo, i. e. on the inspired Sibyl: cf. also Cic. Div. 1, 2, 4.
 
 inspirer: expr. by verb: v. TO INSPIRE.
 
@@ -59442,7 +59437,7 @@ knife:
 knife-grinder
  knife-maker } perh. cultrārius: v. Forcell. s. v.
 
-knight (subs.): ĕques, ĭtis (denoting a person mounted; a horse-soldier; or, a member of the equestrian order): Caes.: Cic. To create any one a k., *aliquem equestri dignitate decorare, ornare; equestri ordini adscribere (Kr.): also, annulis donare, Tac. H. 1, 13: Suet. (in Roman sense only). Knights of the shire, qui de singulis civitatibus pro toto comitatu veniunt, Statute in Milit. Def. 8.
+knight (subs.): ĕques, ĭtis (denoting a person mounted; a horse-soldier; or, a member of the equestrian order): Caes.: Cic. To create any one a k., *aliquem equestri dignitate decorare, ornare; equestri ordini adscribere (Kr.): also, annulis donare, Tac. H. 1, 13: Suet. (in Roman sense only). Knights of the shire, qui de singulis civitatibus pro toto comitatu veniunt, Statute in Milt. Def. 8.
 
 knight (v.): v. preced. art.
 
@@ -60604,7 +60599,7 @@ leaping (part.): may be expr. by saltuātim: Gell. 9, 4, med.
 leaping (subs.): saltus, ūs: v. LEAP (subs.).
 
 leap-year:
-1.  bīsextĭlis annus: Isid. Or. 6, 17, 25: also bisextus annus, Aug.
+1.  bĭsextĭlis annus: Isid. Or. 6, 17, 25: also bisextus annus, Aug.
 2.  intercălāris (al. -arius) annus: Plin. 2, 47, 48.
 
 learn:
@@ -61599,7 +61594,7 @@ linen (subs.):
 1.  linteum textum: l. is the purest attire for religious purposes, l. textum purissimum est rebus divinis velamentum, Apul. Apol.: also simply linteum, Plin. 19, 1, 4: but linteum usu. denotes a piece of l., a linen cloth: to bruise through coarse l. (a coarse cloth), terere per crassum l., ib. 21, 18, 73: wares concealed under paper and l. (wrappings), merces chartis et linteis celatae, Cic. Rab. Post. 14, 40.
 2.  lintea vestis (drapery consisting of linen): (they brought forward) frankincense, perfumes, and l., tus atque odores vestesque l., Cic. Verr. 5, 56, 146. (N.B.—In like manner, linea vestis, Plin. 12, 6, 13; lineus amictus, the latter only of external clothing, Tac. G. 17.)
 3.  līnum (flax: hence poet. cloth made of it): a bag made of very fine l., reticulum tenuissimo l., Cic. Verr. 5, 11, init.: robed in l., lino velatus, Virg. Aen. 12, 120.
-4.  in like manner are used, byssus, i, f. (denoting a very fine kind of flax or linen), carbăsus, i, f. (also a fine kind); with adjj. byssīnus, carbaseus or carbasĭnus: fine l., vestis byssina, tenui bysso texta, Apul.: they wear l., reaching to the feet, corpora usque pedes carbaso velant, Curt. 8, 9, post med.
+4.  in like manner are used, byssus, i, f. (denoting a very fine kind of flax or linen), carbăsus, i, f. (also a fine kind); with adjj. byssĭnus, carbaseus or carbasĭnus: fine l., vestis byssina, tenui bysso texta, Apul.: they wear l., reaching to the feet, corpora usque pedes carbaso velant, Curt. 8, 9, post med.
 
 linen (adj.): linteus, līneus: v. preced. art. A l.-cloth, linteum; dimin. linteolum: Plin.
 
@@ -65470,7 +65465,7 @@ ministering (adj.): *qui ministrat; opem fert miseris: v. TO MINISTER (I.), AID.
 ministration: v. foll. art.
 
 ministry:
-I.  The act of ministering or serving: mĭnistrātio: Vulg. 2 Cor. iii. 7. sqq.: or expr. by minister, ministro: cf. Virg. Aen. 2, 100, Calchante ministro, by the m. or agency of Calchas.
+I.  The act of ministering or serving: mĭnistrātio: Vulg. 2 Cor. iii. 7, sqq.: or expr. by minister, ministro: cf. Virg. Aen. 2, 100, Calchante ministro, by the m. or agency of Calchas.
 II.  Clerical office: mĭnistĕrium: Vulg. Eph. iv. 12.
 III.  The persons jointly entrusted with state affairs: *ii quibus reipublicae administratio mandatur; quibus summa rerum administranda mandatur: cf. Cic. R. Am. 32, 91: and see MINISTER (II.).
 
@@ -65633,7 +65628,7 @@ mischance: infortūnium: v. MISFORTUNE. Phr.: if any m. should happen, si quid f
 
 mischief:
 I.  Harm, loss: incommŏdum, damnum, etc.: v. DAMAGE, INJURY. Phr.: to see that (a person) shall do no m. to the state, prospicere ne quid reipublicae nocere possit, Caes. B. G. 5, 7: so of natural causes: if the blight or hail has done any m., si uredo aut grando quippiam nocuit, Cic. N. D. 3, 35, fin.: what m. a double-tongued man often does, quantum homo bilinguis saepe concinnat mali, Phaedr. 2, 4, 25: so conficere aliquid mali, Ter. Heaut. 5, 3, 1; excitare, ib. 5, 3, 11.
-II.  Intentional injury: mălēfĭcium: to refrain from doing any m., ab injuria et m. temperare, Caes. B. G. 1, 7: Liv.: Ter. So, to do m., malefacere (or as two words), Ter. Heaut. 3, 2, extr. Phr.: to contrive m. (destruction) against any one, pestem alicui machinari, Cic. N. D. 3, 26, init.: to do all the m. you can to any one, *quibuscunque possis modis alteri nocere, obesse, damnum s. malum concinnare: (cf. supr. I.; and TO INJURE): see what a piece of m. she sets about, vide quod inceptet facinus, Ter. Heaut. 3, 3, 39: to make m. (sow the seeds of strife), certamina serere, Liv. 21, 6, init.; causam discordiarum serere inter ..., Suet. Cal. 26, ad fin.
+II.  Intentional injury: mălĕfĭcium: to refrain from doing any m., ab injuria et m. temperare, Caes. B. G. 1, 7: Liv.: Ter. So, to do m., malefacere (or as two words), Ter. Heaut. 3, 2, extr. Phr.: to contrive m. (destruction) against any one, pestem alicui machinari, Cic. N. D. 3, 26, init.: to do all the m. you can to any one, *quibuscunque possis modis alteri nocere, obesse, damnum s. malum concinnare: (cf. supr. I.; and TO INJURE): see what a piece of m. she sets about, vide quod inceptet facinus, Ter. Heaut. 3, 3, 39: to make m. (sow the seeds of strife), certamina serere, Liv. 21, 6, init.; causam discordiarum serere inter ..., Suet. Cal. 26, ad fin.
 
 mischief-maker: i. e. one who breeds quarrels: lītis sător: Liv. 21, 6, init.; turbarum sator atque accendere sollers invidiam, Sil. 8, 260: cf. Pl. Cap. 3, 5, 3, sator sartorque scelerum. In gen. sense, auctor mali, malorum: v. AUTHOR.
 
@@ -65854,7 +65849,7 @@ mistress:
 I.  The head of a household:
 1.  hĕra (with ref. to the slaves); Ter. Ph. 1, 1, 13: Pl. Also = sweetheart: Cat. 68, 136.
 2.  dŏmĭna (often simply = hera; but capable of being used in wider sense): Ter. Heaut. 2, 3, 57 (= hera): Quint. 5, 11, 34. As title of an empress: Suet. Cl. 39. Fig.: the m. and queen of all the virtues (justice), omnium d. et regina virtutum, Cic. Off. 3, 6, 29.
-3.  māterfămĭlias or -ae (also as two words): strictly = uxor quae in manum convenit, Cic. Top. 3, 14 (Dict. Ant. 740, b); but used in wider sense, as a respectful designation of a matron: cf. Liv. 34, 7, ad init., matrem familiae tuam purpureum amiculum habere non sines, will you not suffer the m. of your household to have a purple mantle?
+3.  māterfămĭlias or -ae (also as two words): strictly = uxor quae in manum convenit, Cic. Top. 3, 14 (Dict. Ant. 740, b); but used in wider sense, as a respectful designation of a matron: cf. Liv, 34, 7, ad init., matrem familiae tuam purpureum amiculum habere non sines, will you not suffer the m. of your household to have a purple mantle?
 II.  A sweetheart: most freq. puella: Cat. 2, 1: et pass.: also, domina, Tib. 1, 1, 41; hera, v. supr. (I., 1). Also Venus: cf. Hor. Od. 1, 27, 14 (quae te cunque domat Venus): Virg. E. 3, 68. Or expr. by amo: Phyllis is my m.’s name, Phyllida amo ante alias, ib. 78.
 III.  A kept woman:
 1.  concŭbīna: the less dishonourable appellation for a pellex Dig. 50, 16, 144: Cic.
@@ -66401,7 +66396,7 @@ more (as subs.): plus: v. MORE, adj.
 
 more (adv.):
 I.  In higher degree: (i.) before adjj. or advv., expr. by compar. degree, or in the case of adjj. in -ius by magis: see the several adjj. M. or less ..., magis minusve (with posit. adj.), Quint. 11, 1, 27. (ii.) before other parts of speech:
-1.  măgis (not necessarily implying the applicability of the predicate, in the case with which comparison is made, in any degree at all): they had conquered m. by skill and strategy than valour, m. ratione et consilio quam virtute vicisse, Caes. B. G. 1, 40, med.: cf. Cic. de Or. 2, 4, 15, magis facilitate quam alia culpa mea: v. RATHER. Note specially the phr. magis et (ac) magis, magis magisque, more and more (denoting continual increase): non magis quam, no more than (often = just as little as): I think of Greece m. and m. every day, de Graecia quotidie m. et m. cogito, Cic. Att. 14, 18, fin.: so, quotidie magis magisque minari, id. Phil. 1, 2, 5: Caius would no m. become emperor, than ..., non m. Caium imperaturum, quam ..., Suet. Cal. 19, extr.: Cic.
+1.  măgis (not necessarily implying the applicability of the predicate, in the case with which comparison is made, in any degree at all): they had conquered m. by skill and strategy than valour, m. ratione et consilio quam virtute vicisse, Caes. B. G. 1, 40, med.: cf. Cic. de Or. 2, 4, 15, magis facilitate quam alia culpa mea: v. RATHER. Note specially the phrr. magis et (ac) magis, magis magisque, more and more (denoting continual increase): non magis quam, no more than (often = just as little as): I think of Greece m. and m. every day, de Graecia quotidie m. et m. cogito, Cic. Att. 14, 18, fin.: so, quotidie magis magisque minari, id. Phil. 1, 2, 5: Caius would no m. become emperor, than ..., non m. Caium imperaturum, quam ..., Suet. Cal. 19, extr.: Cic.
 2.  plus (denoting comparison of the degree to which anything exists or may be predicated): whether letter or spirit should weigh m., verbane plus an sententia valere debeat, Cic. Top. 25, 96: I love Pompey m. and m. every day, Pompeium plus plusque in dies diligo, Cic. Att. 6, 2, 6. Also, in comparison by means of numeral advv.: not m. than once, non plus quam semel, Cic. Off. 3, 15, 61: or without quam, more than a thousand times, plus millies, Ter. Eun. 3, 1, 32.
 II.  In addition:
 1.  amplius: (this) he claims back, nothing m., (hoc) repetit, nihil a., Cic. Verr. 5, 49, init.: Ov.
@@ -66501,7 +66496,7 @@ III.  For building:
 
 mortgage (subs.):
 1.  hy̆pŏthēca (security given in real property, not moveable): Just. Inst. 4, 6, 9: to transfer an estate as a m., fundum hypothecae dare, Marc. Dig. 20, 1, 16: in gen. sense, hypothecam obligare, ib. 20, 1, 13 § 6: to be released from a m., hypotheca liberari, ib. 20, 6, 5 § 2: the m. terminates, solvitur h., ib. init.
-2.  pignus, ŏris, n. (strictly a pledge consisting of moveable property; but used also in wider sense): to receive an estate on m., fundum pignori accipere, Marc. Dig. 20, 6, 8 § 9: to satisfy a m., p. liberare, Ulp. ib. 20, 6, 6: cf. TO MORTGAGE.
+2.  pignus, ŏris, n. (strictly a pledge consisting of moveable property: but used also in wider sense): to receive an estate on m., fundum pignori accipere, Marc. Dig. 20, 6, 8 § 9: to satisfy a m., p. liberare, Ulp. ib. 20, 6, 6: cf. TO MORTGAGE.
 3.  oblĭgātio (the actual transaction): Modest. Dig. 20, 1, 26 § 1. Sometimes servitus may serve, implying the surrender of certain rights on real property: cf. Pomp. in Dig. 20, 1, 12: quamdiu pecunia non soluta sit, eis servitutibus creditor utatur.
 Phr.: action for (connected with) m., actio hypothecaria, Marc. Dig. 20, 6, 8 § 2.
 
@@ -67352,7 +67347,7 @@ nadir: *nadir, indecl.: punctum pedum (? sub pedibus) quod nadir vocant (Kr.).
 
 nag: căballus (a horse for common purposes; a hack): Hor.: Mart.: v. HORSE, GELDING. (Equus, usu. = a war-horse or racer.)
 
-naiad: nāĭas, ădis; and nāīs, ĭdis, f.: Aegle, most beautiful of the n.s, Aegle pulcherrima naiadum, Virg. Ecl. 6, 21. See also NYMPH.
+naiad: nāĭas, ădis; and nāïs, ĭdis, f.: Aegle, most beautiful of the n.s, Aegle pulcherrima naiadum, Virg. Ecl. 6, 21. See also NYMPH.
 
 nail (subs.):
 I.  Of man or beast: unguis, is, m.: to clean one’s n.s with a penknife, cultello purgare u., Hor. Ep. 1, 7, 52: to cut one’s n.s, u. ponere, Hor. A. P. 2, 97; u. subsecare ferro, Ov. Fast. 6, 2, 30; u. deponere, resecare, recīdere, Petr.: a n.’s breadth, u. transversus, Pl. Aul. 1, 1, 18; u. latus, Cic. Fam. 7, 25: to the n. (very exactly), ad unguem, Virg. G. 2, 277: to bite one’s n.s (in meditation), rodere ungues, Hor. Sat. 1, 10, 71; (in anger), mordēre u., Prop. 4, 24, 24. Dimin., unguiculus (young or tender n.), Cic. Fam. 1, 6. Phr.: tooth and n., manibus pedibusque (conari), Ter. And. 1, 1, 134; toto corpore atque omnibus ungulis, Cic. Tusc. 2, 24, 56: cf. navibus atque quadrigis, Hor. Ep. 1, 11, 29.
@@ -69536,7 +69531,7 @@ III.  To denote the material of which a thing is made:
 3.  expr. by adjj. in -eus, -nus: e. g. made of wood, marble, fir, oak, ligneus, marmoreus, abiegnus, ilignus, etc.: v. WOODEN, etc.
 IV.  Denoting quality or description:
 1.  expr. by gen. or abl., but only when the latter subs. has an adj. joined with it (L. G. §§ 274, 318): a man of the highest talents, vir summae indolis or summa indole; summi ingenii or summo ingenio: pass.
-2.  when the second subs. has no adj., represent the Eng. subs. by an adj.: thus, a thing of beauty, res pulchra; id quod pulchrum est: see corresponding adj.
+2.  when the second subs. has no adj., represent the Eng. subs. by an adj.: thus, a thing of beauty, res pulchra; id quod pulchrum est: see corresponding adjj.
 V.  To denote cause: expr. by abl.: e. g. to die of a disease, of hunger, of cold, morbo, inedia, frigore perire: L. G. § 311.
 VI.  = About, with reference to: de: v. CONCERNING.
 VII.  Inseparable from certain verbs; as to smell of, taste of, consist of: v. TO SMELL, etc.
@@ -73298,7 +73293,7 @@ perfectness: v. PERFECTION.
 
 perfidious: perfĭdus, perfĭdiōsus: v. TREACHEROUS, UNFAITHFUL.
 
-perfidiously: perfĭdiōsē: Cic.: Suet. Less freq. perfĭdē: Sen. Contr.: Gell.: v. TREACHEROUSLY.
+perfidiously: perfĭdiōsē: Cic.: Suet. Less freq. perfĭde: Sen. Contr.: Gell.: v. TREACHEROUSLY.
 
 perfidiousness
  perfidy } perfĭdia: Cic.: Suet.: v. TREACHERY.
@@ -73411,7 +73406,7 @@ perish:
 2.  intĕreo, 4, irr. (strictly, to be lost; comp. Cic. Fin. 3, 14, init., interit [= disappears] magnitudine maris Aegaei stilla muriae: whereas pereo is to come to an end, be absolutely destroyed): the crops p. (lost among the weeds), int. segetes, Virg. G. 1, 152: in gen. sense, to p. by famine or sword, fame aut ferro int., Caes. B. G. 5, 30.
 3.  occĭdo, di, cāsum, 3 (to fall, go to ruin; be cut off): to p. by the sword, ferro oc., Virg. Aen. 2, 581: so, in proelio (proeliantem) oc., Cic. Fam. 9, 5. Join: occidere et exstingui, Cic. N. D. 2, 9, 23.
 4.  pass. of exstinguo, nxi, nctum, 3 (to cut off utterly): a (whole) house has p.’d utterly, gens ab stirpe exstincta est, Liv. 9, 34, med.: Cic. Join: exstingui atque tolli [of the laws], Cic. Agr. 3, 2, 5.
-5.  intercīdo, di, 3 (mostly poet. = intereo): he was an augur; his name has p.’d with length of years, augur erat; nomen longis intercidit annis, Ov. F. 2, 443: Plin.
+5.  intercĭdo, di, 3 (mostly poet. = intereo): he was an augur; his name has p.’d with length of years, augur erat; nomen longis intercidit annis, Ov. F. 2, 443: Plin.
 
 perishable:
 1.  expr. by circuml.: p. commodities, *quae cito corrumpuntur; *quae diutius incorrupta servari non possunt; *quae facile pereunt: v. TO SPOIL, PERISH.
@@ -73655,7 +73650,7 @@ perspicuous:
 (Luculentus = full of light, brilliant, excellent: planus, plain and straightforward.)
 
 perspicuously:
-1.  dĭlūcĭdē: Cic.: Liv. Also, lūcĭde: Cic.: Liv.
+1.  dīlūcĭdē: Cic.: Liv. Also, lūcĭde: Cic.: Liv.
 2.  perspĭcuē: Cic. Join: plane et perspicue; aperte et perspicue, Cic.: dilucide atque perspicue, Plin. (For syn. v. preced. art.)
 3.  ēnōdātē (infreq.): to narrate carefully and p., diligenter et e. narrare, Cic. Inv. 1, 21, extr.
 4.  ēnucleātē (like preced., implying the careful clearing away of difficulty and confusion): id. Or. 9, 28.
@@ -73955,7 +73950,7 @@ phlegmatically: lentē, indiffĕrenter (v. rare): v. COOLLY.
 
 phlogistic: *phlŏgistĭcus: chem. t. t.
 
-phoenix: phoenix, ĭcis, m.: Tac. A. 6, 28 (avis p.): Plin.: Ov.
+phoenix: phoenix, īcis, m.: Tac. A. 6, 28 (avis p.): Plin.: Ov.
 
 phonetic: *phōnētĭcus: necessary as t. t. Phr.: to adopt the p. principle in orthography, *voces accuratius quemadmodum exprimuntur scribere; *phonetica (quam dicunt) scribendi ratione uti.
 
@@ -74006,7 +74001,7 @@ physician:
 2.  expr. by imperf. part. of mĕdeor, 2 (cf. L. G. § 658): to abide by the advice of the p.s, esse in potestate medentium, Curt. 3, 5, fin.: the liquid is in use among p.s, humor in usu medentium est, Tac. H. 5, 6: Plin.: Ov.
 Phr.: to practise as a p., medicinam exercere, Cic. Clu. 63, extr.; m. factitare, Pollio in Quint. 7, 2, 26; m. facere, Phaedr. 1, 14, init.: a very skilful p., vir medicinae [medicae] artis peritissimus, Aug. Conf. 4, 3. (For circulator, v. QUACK.)
 
-physics: phy̆sĭca, orum, n. pl.: ignorant of p., physicorum ignarus, Cic. Or. 34, 119. Also, phy̆sĭca sc. ars (the science or theory, as distinguished from its subject matter): id. Fin. 3, 22, init.: or, phy̆siŏlogia: cf. Cic. N. D. 1, 8, 20.
+physics: physĭca, orum, n. pl.: ignorant of p., physicorum ignarus, Cic. Or. 34, 119. Also, phy̆sĭca sc. ars (the science or theory, as distinguished from its subject matter): id. Fin. 3, 22, init.: or, phy̆siŏlogia: cf. Cic. N. D. 1, 8, 20.
 
 physiognomical: *phy̆siognōmŏnĭcus: Morhof Polyh., work by: cf. title of Arist. (?), φυσιογνωμονικά.
 
@@ -76145,7 +76140,7 @@ powder (subs.):
 I.  Of any kind:
 1.  pulvis, ĕris, m.: to pound a root to p., radicem in p. conterere, Plin. 26, 11, 70: a very fine p., p. subtilissimus, cf. id. 18, 7, 14 (subtilis farina). Dimin. pulvisculus (rare): Solin.: Apul.
 2.  fărīna (strictly, flour or meal): to dry leaves to a p., folia in f. siccare, Plin. 23, 9, 81.
-3.  pollen, ĭnis, m. (strictly, fine flour): to bruise (a dry plant) to p., in p. tundere, id. 19, 5, 29.
+3.  pollen, ĭnis, n. (strictly, fine flour): to bruise (a dry plant) to p., in p. tundere, id. 19, 5, 29.
 II.  For firearms: *pulvis pyrius s. nitratus: v. GUNPOWDER.
 
 powder (v.):
@@ -77087,7 +77082,7 @@ prim: perh. mōrōsior (over particular): cf. Suet. Caes. 45. Cf. PRIMNESS.
 
 primacy: prīmātia, ae: Du C.
 
-primal: perh. prīmĭgēnius, princĭpālis: v. ORIGINAL. Or expr. by primus: v. FIRST.
+primal: perh. prīmĭgĕnius, princĭpālis: v. ORIGINAL. Or expr. by primus: v. FIRST.
 
 primarily: ĭnĭtio, princĭpio: v. ORIGINALLY.
 
@@ -77312,7 +77307,7 @@ prize-essay: *perh. tractatus palmaris (cf. Cic. N. D. 1, 8, 20, p. sententia): 
 
 — fighter: pŭgil, ĭlis: v. PUGILIST.
 
-— money: mănŭbiae (money obtained from the sale of booty): v. PLUNDER. Or better, pecunia manubialis, Suet. Aug. 30. (Hor. uses, viatica, orum: Ep. 2, 1, 26.)
+— money: mănŭbiae (money obtained from the sale of booty): v. PLUNDER. Or better, pecunia manubialis, Suet. Aug. 30. (Hor. uses, viatica, orum: Ep. 2, 2, 26.)
 
 probability:
 1.  sĭmĭlĭtūdo vēri: Cic. Part. 11, fin.: or in reversed order, veri sim., id. Ac. 2, 33, 107 (also written as one word: less well).
@@ -79467,7 +79462,7 @@ III.  Fig., a vigorous and determined effort: Phr.: to make a p., expr. by verb:
 (1).  insto, 1: esp. as pass. impers.: if a p. were made, si instetur [suo milite vinci Romam posse], Liv. 2, 44 (like, “one vigorous p. will force the enemy to cry out for quarter,” Addison).
 (2).  urgeo, si, 2: Join: urgere, instare: make a p. and finish the work, quamobrem urge, insta, perfice, Cic. Att. 13, 32.
 (3).  tento, 1 to make a p. for freedom, libertatem tentare, Liv. 6, 18: I’ll make another p. for it, *iterum tentabo (Ainsw.). Comp. also foll.: a determined p. must be made, agenda res est et audenda, Liv. 35, 35: making a great p. at the enemy, ad hostes magno conatu profectus, Liv. 7, 6.
-IV.  Also fig., extremity: discrīmen, īnis, n.: it has come to the last p., in summo res est discrimine, Caes. B. G. 6, 38: ad extrema perventum est, Curt. 4, 14: (in battle) ad triarios ventum est (v. Dict. Antt. s. v. EXERCITUS): cf. adducta est res in maximum periculum et extremum pene d., Cic. Phil. 7, 1: when he sees the last p. of the war is come, postquam adesse d. ultimum belli animadvertit, Liv. 44, 23: to desert (or fail) one at the p., in ipso d. periculi aliquem destituere, Liv. 6, 17. Phr.: at the last p., in extremis suis rebus, Caes. B. G. 2, 25, fin.
+IV.  Also fig., extremity: discrīmen, ĭnis, n.: it has come to the last p., in summo res est discrimine, Caes. B. G. 6, 38: ad extrema perventum est, Curt. 4, 14: (in battle) ad triarios ventum est (v. Dict. Antt. s. v. EXERCITUS): cf. adducta est res in maximum periculum et extremum pene d., Cic. Phil. 7, 1: when he sees the last p. of the war is come, postquam adesse d. ultimum belli animadvertit, Liv. 44, 23: to desert (or fail) one at the p., in ipso d. periculi aliquem destituere, Liv. 6, 17. Phr.: at the last p., in extremis suis rebus, Caes. B. G. 2, 25, fin.
 V.  A pimple: pustŭla: v. PUSTULE.
 
 pusher (subs.): one who pushes on or forward (a person, scheme, etc.): impulsor: but usu. by the verbs.
@@ -79821,7 +79816,7 @@ V.  To bring into any state: affĭcĭo, 3, with abl. gen. term: to p. to death (
 
 put to sea:
 1.  solvo, 3: with acc. of navis or classis (prop. to cast off moorings, to weigh anchor, to loose from): subj. of the person: (Caesar) p. to sea a little past midnight, ipse paulo post mediam noctem naves solvit, Caes. B. G. 4, 36 (cf. ib. 23): with a and abl. of the land; cf. naves conscenderunt et a terra solverunt, id. B. C. 3, 101: abl. of the place; mercatores Alexandria solvisse, Cic. Off. 3, 12, 50: also subj. of the ships; cf. naves xviii. ex superiore portu leni vento solverunt, Caes. B. G. 4, 28: pass. with navis as subj.; interea e portu nostra navis solvitur, Pl. Bac. 2, 3, 54.
-2.  ēdūco, 3, navem, etc.: cf. TO PUT OFF; TO PUT OUT (of port); TO WEIGH. Poet. solvere vela, Prop. 1, 17, 26. Phr., poet.: in altum vela dabant, Virg. Aen. 1, 34: Vulg. has the simple verb: duc in altum (p. out into deep water), Luc. v. 4: Vulg. also has nāvĭgo, Act. xiii. 13, xxi. 1: and tollo, Act. xxvii. 4, 21: cf. TO LAUNCH; TO LOOSE; TO SAIL; TO WEIGH (anchor).
+2.  edūco, 3, navem, etc.: cf. TO PUT OFF; TO PUT OUT (of port); TO WEIGH. Poet. solvere vela, Prop. 1, 17, 26. Phr., poet.: in altum vela dabant, Virg. Aen. 1, 34: Vulg. has the simple verb: duc in altum (p. out into deep water), Luc. v. 4: Vulg. also has nāvĭgo, Act. xiii. 13, xxi. 1: and tollo, Act. xxvii. 4, 21: cf. TO LAUNCH; TO LOOSE; TO SAIL; TO WEIGH (anchor).
 
 — together: collĭgo, 3: condo, 3: confĕro, 3: compōno, 3: v. TO COLLECT; TO GATHER: to p. together broken bones, condere ossa, Cels. 8, 23: v. TO SET: to p. together the rules of medicine, praecepta medendi cond., Plin. 26, 2, 6: v. TO COMPILE; TO COMPOSE.
 
@@ -79955,7 +79950,7 @@ puzzling (adj.):
 3.  perplexus: cf. p. sermones, Liv. 40, 5: p. responsum, id. 35, 14, fin.: cf. id. 34, 57: and for the compar., cf. perplexius carmen, id. 25, 12: ratio perplexior, Plin. 2, 15, 13.
 4.  ambĭgŭus: Pl. Ps. 2, 4, 69: cf. oracula amb., Cic. Div. 2, 56: responsa, Suet. Tib. 24. In a p. manner, per ambages, Liv. 1, 56.
 
-pygmean: (“that pygmean race Beyond the Indian mount, warred on by cranes,” Milton): pygmaeus: cf. Juv. 13, 166, seq.:
+pygmean: (“that pygmean race Beyond the Indian mount, warred on by cranes,” Milton): pygmaeus: cf. Juv. 13, 166, seqq.:
 Ad subitas Thracum volucres, nubemque sonoram
 Pygmaeus parvis currit bellator in armis:
 Mox impar hosti, raptusque per aëra curvis
@@ -80272,7 +80267,7 @@ III.  Concrete: the quality: a term formerly used by our best writers, but now v
 1.  nōbĭlĭtas: a follower (or admirer) of the q., nobilitatis fautor, Cic. Rosc. Am. 6: cf. superbia commune nobilitatis malum, Sall. J. 64: with a pl. verb, id. ib. 41: also nobiles: cf. n. nostri, Plin. Ep. 5, 17.
 2.  illustres: used as a title of high officers under the later empire. Also expr. by phrr. with the above subs. and adjs.: but this wants the terseness of the one Eng. word.
 IV.  In the opp. sense, low or mean q.:
-1.  hŭmĭlĭtas, ātis, f.: h. generis ac nominis, Suet. Vesp. 4: and alone: cf. h. alicujus despicere, Cic. Phil. 13, 10, 23: objicere h. alicui, Liv. 26, 31. Join: propter h. et obscuritatem, Cic. Off. 2, 13, 45: superl., the lowest q. of birth, infima h. natalium, Plin. 18, 6, 7: expr. by adj.: of low q., humiles nati, Phaedr. 1, 27, 2: cf. ut si parentibus nati sint humilibus, Cic. Am. 19, 70. Join: h. et obscuri homines, Cic. Div. 1, 40, 88: cf. Vulg. Luc. i. 52: compar. humiliores, opp. to opulentiores, Hirt. B. G. 8, 51, fin.: superl., humillimus homo de plebe, Liv. 3, 19.
+1.  hŭmĭlĭtas, atis, f.: h. generis ac nominis, Suet. Vesp. 4: and alone: cf. h. alicujus despicere, Cic. Phil. 13, 10, 23: objicere h. alicui, Liv. 26, 31. Join: propter h. et obscuritatem, Cic. Off. 2, 13, 45: superl., the lowest q. of birth, infima h. natalium, Plin. 18, 6, 7: expr. by adj.: of low q., humiles nati, Phaedr. 1, 27, 2: cf. ut si parentibus nati sint humilibus, Cic. Am. 19, 70. Join: h. et obscuri homines, Cic. Div. 1, 40, 88: cf. Vulg. Luc. i. 52: compar. humiliores, opp. to opulentiores, Hirt. B. G. 8, 51, fin.: superl., humillimus homo de plebe, Liv. 3, 19.
 2.  ignōbĭlĭtas, ātis, f.: ign. generis: cf. multis viris fortibus ne ignobilitas objiceretur, Cic. Mur. 8, 17: absol. Join: malorum turba quaedam, paupertas, ignobilitas, humilitas, id. Tusc. 5, 12, 29. Also expr. by the adj. ignōbĭlis, ĕ: ign. vulgus, Virg. Aen. 1, 149: a maiden of low q., ign. virgo, Ter. Ph. 1, 2, 70: sprung from a family of no mean q., ex aliqua familia non ignobili, Cic. Verr. 5, 11, 28. Also by ignōtus (poet.): you (don’t) turn up your nose at men of low q., (non) naso suspendis adunco Ignotos, Hor. S. 1, 6, 5: cf. Quo patre sit natus, num ignota matre inhonestus, id. ib. 35.
 
 qualm (subs.): a sudden sensation of sickness, loathing, or sickly faintness, and fig. disgust, aversion:
@@ -80288,7 +80283,7 @@ qualmish:
 I.  Of persons:
 1.  fastīdĭōsus: Varr. R. R. 2, 5, 15: cf. “Careless and qualmish, with a yawning face” (Dryden): and expr. by part.: cf. fastidiens stomachus, Sen. Ep. 2.
 2.  nausĕābundus, Sen. Ep. 108, fin.: subs. nausĕātor, m.: id. Ep. 53.
-3.  crūdus (q. fr. indigestion: esp. as the consequence of excess): Hor. S. 3, 5, 49: who feeling q. next day gorge themselves again, qui crudi postridie se rursus ingurgitent, Cic. Fin. 2, 8, 23: compar. crudior, id. Clu. 60, 128. To be q. at, fastīdĭo, īvi or ĭi, ĭtum, 4: omnia f., Hor. S. 1, 2, 115: olus, id. Ep. 1, 17, 15: cactos in cibis, Plin. 21, 16, 57: so “I am q. at the smell of leek,” (Shaksp.), *porri odorem fastidio: sometimes nausĕo, 1 (prop. to be sick): if he is q. without being sick, si sine vomitu nauseavit, Cels. 1, 3: Fig. (both in same piece), tu, qui hoc jocorum legere fastidis genus, Phaedr. 4, 6, init.: qui consulto nauseant (make it their business to be q.), id. ib. fin.: v. SQUEAMISH.
+3.  crūdus (q. fr. indigestion: esp. as the consequence of excess): Hor. S. 3, 5, 49: who feeling q. next day gorge themselves again, qui crudi postridie se rursus ingurgitent, Cic. Fin. 2, 8, 23: compar. crudior, id. Clu. 60, 128. To be q. at, fastīdĭo, īvi or ĭi, ītum, 4: omnia f., Hor. S. 1, 2, 115: olus, id. Ep. 1, 17, 15: cactos in cibis, Plin. 21, 16, 57: so “I am q. at the smell of leek,” (Shaksp.), *porri odorem fastidio: sometimes nausĕo, 1 (prop. to be sick): if he is q. without being sick, si sine vomitu nauseavit, Cels. 1, 3: Fig. (both in same piece), tu, qui hoc jocorum legere fastidis genus, Phaedr. 4, 6, init.: qui consulto nauseant (make it their business to be q.), id. ib. fin.: v. SQUEAMISH.
 II.  Of things, causing sickness or disgust: fastidiendus: a q. smell, euphorbiae sucus fastidiendum odorem habet, Plin. 25, 7, 38: fastīdĭōsus: nausĕōsus: nausĕābĭlis.
 
 qualmishness: nausĕŏla, f.: Cic. Att. 14, 8: nausea molestia, Cic. Fam. 16, 11: v. QUALM: SQUEAMISHNESS.
@@ -80633,7 +80628,7 @@ opprĭmo: Join: opprimo et conficio: what avails Valour or strength, though matc
 queller: (e. g. “q. of Satan,” Milton):
 1.  victor, ōris, m.: omnium gentium, Cic. Pis. 7, 16: v. CONQUEROR.
 2.  oppressor, ōris, m.: cf. oppressores dominationis, Pseudo-Brut. in Ep. ad Brut. 1, 16: v. SUBDUER.
-3.  dŏmĭtor, oris, m.: maris d. (Neptunus), Virg. Aen. 5, 799: and domitrix, ĭcis, f.: v. RULER, TAMER.
+3.  dŏmĭtor, oris, m.: maris d. (Neptunus), Virg. Aen. 5, 799: and domitrix, īcis, f.: v. RULER, TAMER.
 
 quench (v. a.):
 I.  To put out fire by strong means: usu. poet. or fig.: for lit. sense cf. TO PUT OUT: TO EXTINGUISH. (N.B. the simple stinguo, 3, is early, poet., and intrans. in Pass., implying a Trans. Act.: fig. of colour; ut cernere possis Evanescere paulatim stinguique colorem, Lucr. 2, 828: cf. id. 1, 666,
@@ -81014,7 +81009,7 @@ quiet (s.):
 I.  Gen. sense, the absence of disturbance: stillness: repose: rest.
 1.  quĭēs, ētis, f.
 2.  tranquillitas, ātis, f.: (usu. the calmness of the sea): Join: cf. locus quietis et tranquillitatis plenissimus, Cic. de Or. 1, 1: cf. omnem tranquillitatem et quietem senectutis acceptam refert clementiae tuae, id. Deiot. 13, 38. Join: mira serenitas cum tranquillitate, i. e. the peculiar q. of a still, calm day, Liv. 26, 11: (cf., in the abstract, “Indulgent quiet, power serene,” Hughes). Fig.: q. (or peace) of mind, cf. securitas, quae est animi tanquam tr., Cic. Fin. 5, 8, 23: (with quietus): cf. QUIET, adj. Join: tr. atque otium (q. and repose in one’s daily life): cf. (Agricola) tranquillitatem atque otium penitus auxit, Tac. Agr. 40: v. CALMNESS: STILLNESS. Also the n. of the adj. used subs. (not in nom.), tranquillum, n., a state of q.: to live in q., esse in tranquillo, Ter. Eun. 5, 9, 8: cf. (Deus) qui fluctibus e tantis vitam in tam tranquillo locavit, Lucr. 5, 12.
-3.  rĕquĭes, ētis, eī, and ē, f. (after labour and trouble), a delicious q., r. plena oblectationis, Cic. Am. 27, 103. Phr.: in q. resting places, in requie, Vulg. Is. xxxviii. 18: v. RECREATION: REST: REPOSE. Also, in this sense, rĕmissio, ōnis, f.: used with quies, Cic. Coel. 17: every one ought to be allowed some interval of q., danda est omnibus aliqua remissio, Quint. 1, 3, 8: v. RELAXATION.
+3.  rĕquĭes, ētis, eï, and ē, f. (after labour and trouble), a delicious q., r. plena oblectationis, Cic. Am. 27, 103. Phr.: in q. resting places, in requie, Vulg. Is. xxxviii. 18: v. RECREATION: REST: REPOSE. Also, in this sense, rĕmissio, ōnis, f.: used with quies, Cic. Coel. 17: every one ought to be allowed some interval of q., danda est omnibus aliqua remissio, Quint. 1, 3, 8: v. RELAXATION.
 4.  ōtĭum, n., (opp. to the pressure of affairs: v. LEISURE): to obtain q., in otium venire, Cic. Att. 1, 7: to enjoy q., otio frui, id. Off. 3, 1, 3: I’m so in love with q., sic enim sum complexus otium, ut ab eo divelli non queam, Cic. Att. 2, 6: in a bad sense, a lazy q., o. inertissimum et desidiosissimum, id. Agr. 2, 33: to waste (or, lounge away) one’s q. (quiet time) in sloth, o. segne trahere, Tac. H. 4, 70. Expr. by adj. (subjectively): when he took up his pen in q., quum otiosus stilum prehenderat, Cic. Brut. 24, 93. To live in q., in otio vivere, id. Agr. 2, 37, 103. Join: ot. et tranquillitas: to seek for q. and tranquillity in life, ot. ac tranq. vitae sequi, id. Mur. 27, 55.
 5.  pax, pācis, f.: cf. temperantia pacem animis affert, Cic. Fin. 1, 14; to reign in q., in pace regnare, Vulg. 2 Paralip. xiv. 5.
 6.  sĭlentium, n.; v. SILENCE, STILLNESS: not only opp. to speaking, but to noise in gen., and, in wider sense, to disturbance: peace and q., Join: otium et s. est, Ter. Hec. prol. alt. 35: in the q. (i. e. stillness) of night: cf. se vocem noctis silentio audisse clariorem humana, Liv. 5, 32: Plur. cf. severa silentia noctis, Lucr. 4, 461: cf. per muta silentia noctis, Ov. M. 7, 184: hence expr. “the land A dreadful q. felt, and, worser far Than arms, a sullen interval of war,” Dryden. Join: sil. otiumque (q. and truce, or inaction) inter armatos, Liv. 2, 45: the q. of the fields or country (noiselessness): cf. nactus silentia ruris (when he reached the q. fields), Ov. M. 1, 235: to keep watch in q., cum silentio praestolari, Vulg. Jud. xvi. 2: the words of the wise are heard in q., verba sapientium audiuntur in silentio, id. Eccles. ix. 17: to pass one’s life in q. (opp. to action), vitam silentio transire, Sall. C. 1: with gen.: a perpetual q. (of inaction) in the courts and forum, s. perpetuum judiciorum ac fori, Cic. Pis. 14, 32: just such was the q. course of his praetorship, idem praeturae tenor et silentium, Tac. Agr. 6. Also expr. in quiet by tacitus, etc. (v. QUIET, adj.: QUIETLY). Transf.: he reigned in q. at Amyclae (lit., over the q. A.), tacitis regnavit Amyclis, Virg. Aen. 10, 564.
@@ -81067,7 +81062,7 @@ quiet (v. a.):
 
 quieter (s.): one who quiets, pācātor: sēdātor, etc.: v. PACIFIER.
 
-quieting (s.): plācātio (and -men): sēdātio (and -men), etc.: v. CALMING. PACIFYING: SOOTHING: e. g. moerendi sedatio, Cic. Tusc. 3, 29, 65: animi sed., id. Fin. 1, 19, fin.: perturbationum animi sed., Cic. Off. 1, 27.
+quieting (s.): plācātio (and -men): sēdātio (and -men), etc.: v. CALMING. PACIFYING: SOOTHING: e. g. moerendi sedatio, Cic. Tusc. 3, 27, 65: animi sed., id. Fin. 1, 19, fin.: perturbationum animi sed., Cic. Off. 1, 27.
 
 quietly (adv.):
 1.  quĭētē: a life spent q., q. acta aetas, Cic. de Sen. 5: that which conduces most to living q., quod aptissimum est ad q. vivendum, Cic. Fin. 1, 16. Comp., Join: quietius tranquilliusque, Liv. 27, 12: sup., they retreated very q., quietissime se receperunt, Caes. B. C. 3, 4: also expr. by the adj.: sleeping q., quietos, Tac. A. 1, 49.
@@ -81277,7 +81272,7 @@ B.  Expr. by adjectives: in gen. adjs. of quantity, quality, position, and relat
 1.  omnis (like all, adverbially, in Engl.): nom.: I’m q. full of (q. devoted to) this, omnis in hoc sum, Hor. Ep. 1, 1, 11: I shall not q. die (something of me will survive), non omnis moriar, multaque pars mei Vitabit Libitinam, id. Od. 1, 30, 6: q. all, ad unum omnes (to a man), Cic. Am. 23, 86: acc.: to do q. (just) the same as, efficere omnia eadem quae, Pl. Asin. 3, 3, 23: abl.: to plead q. earnestly, omnibus precibus contendere, Caes. B. G. 5, 6. Neut. pl. absol.: omnia: cf. tramites, omnia plani (q. level or smooth), et ex facili mobiles, Sen. Cons. ad Marc. 25: per omnia, Quint. 5, 2, 3: q. praiseworthy, per omnia laudabilis, Vell. 2, 33: omni ab parte: no state (condition of life) is q. happy (or blest), nihil est ab omni parte beatum, Hor. Od. 2, 16, 27: with numeri (parts, members: v. COMPLETELY: PERFECTLY): to be q. complete (or perfect), omnes numeros habere, or continere, Cic. Fin. 3, 7: and in abl., cf. a book q. perfect in all points (or, q. finished), liber numeris omnibus absolutus, Plin. Ep. 9, 38. Join: omn. num. atque partibus: cf. mundus perfectus expletusque omnibus suis numeris atque partibus, Cic. N. D. 2, 13: with ratio: omni ratione.
 2.  tōtus: v. WHOLE: WHOLLY: ALTOGETHER: TOTALLY: nom. with adjs.: I’m q. devoted to you and yours, sum totus vester, Cic. Fam. 15, 7: that’s q. false, falsum est id totum, id. Rep. 2, 15. Phr.: q. a perfect man, in se ipso totus, teres atque rotundus, Hor. S. 2, 7, 86: with verbs: I’m q. in a fright, totus tremo horreoque, Ter. Eun. 1, 2, 4: I’m q. out of sorts with myself, eheu! quam ego nunc totus displiceo mihi, Ter. Heaut. 5, 4, 20: he’s q. altered, totus commutatus est: with subs. and prons. gov. by in: q. absorbed in (one’s thoughts), totus in illis, Hor. S. 1, 9, 2: I’m q. alarmed, t. sum in metu, Pl. Cist. 2, 1, 59: he’s q. in love, in amore t. est, Ter. Ad. 4, 2, 50: abl.: q. through the night, tota nocte, Caes. B. G. 1, 26: to be of q. a different opinion, Join: universa re et tota sententia dissidere, Cic. Fin. 4, 1, 2: to be q. wrong, mistaken, (vulg., to be q. out), toto coelo errare, Macr. Sat. 3, 12 (a late phr.): cf. tota erras via, Ter. Eun. 2, 2, 14: you are q. wrong not only as to the fact but the time, in eo non tu quidem tota re sed temporibus errasti, Cic. Phil. 2, 9, fin.: with preps.: ex toto: Ov. Pont. 4, 8, 72: Plin. 11, 17, 17: Col. 5, 8, 6: in totum: a thing q. different, res in totum diversa, Plin. 31, 7, 42: id. 2, 90, 2.
 3.  sōlus, ūnus, and such adjs., with or without emphatic adjuncts: q. alone, solus per se, Cic.: I did it q. by myself, egomet solus feci, Pl. Am. 1, 1, 269: with gen.: I am left q. alone, ego meorum solus sum meus, Ter. Ph. 4, 1, 21: with inter: solus inter omnes, Mart. 4, 2; ex omnibus, Cic. de Or. 3, 18. Join: unus solus, Cic. Pis. 40, 96.
-4.  expr. by the superl. of adjs. in general, and particularly of those of time and place: as īmus (q. at the end, e. g. of a table): summus (q. the first, in rank): and the subs. summa in various constructions, esp. ad summam, in summum: ultimus, esp. ad ultimum (to the last degree).
+4.  expr. by the superl. of adjs. in general, and particularly of those of time and place: as īmus (q. at the end, e. g. of a table): summus (q. the first, in rank): and the subs. summa in various constructions, esp. ad summam, in summam: ultimus, esp. ad ultimum (to the last degree).
 5.  ălius, with emphatic reduplication, = q. different: cf. aliud est maledicere, aliud accusare (reviling and accusation are q. different things), Cic. Coel. 3: cf. aliud est servum esse, aliud servire, Quint. 5, 10, 60.
 6.  many adjs. and advs., being emphatic either in their own meaning, or by virtue of the context, include the sense of quite.
 C.  Prepositions in composition give the force of quite; esp. per, con, ex, in, re, sub, trans: (these will be suggested by the particular adj. or v.): e. g. comedo (to eat q. up), Vulg. Gen. xxxi. 15: conficio, perficio (q. to finish): confringo (to break q. in pieces): compleo, expleo, impleo, repleo (q. to fill): permuto (q. to change): perterritus (q. frightened), cum multis aliis: (you see how) the rivers are q. frozen over, flumina constiterint, Hor. Od. 1, 9, 4: q. easily, perfacile, Cic. R. A., 7, 20: an ex. of emphatic fulness, ut tota mente et omnibus artubus contremiscam, Cic. de Or. 1, 26, 121: transilire, with trans or acc. alone (to leap q. over).
@@ -82142,7 +82137,7 @@ rattling (adj.): Phr.: a r. fellow, blătĕro (v. RATTLER): a r. dose of medicin
 
 ravage (v.):
 1.  vasto, 1: to r. lands with fire and sword, agros ferro ignique v., Liv. 3, 68: also absol., for the purpose of r.ing, vastandi causa, Caes. B G. 5, 19. Comps. (1) ēvasto, 1 (to destroy by r.ing): Liv. 8, 37 (Samnium evastatum). (2). pervasto, 1 (to r. greatly): Liv. 8, 37.
-2.  pōpŭlor, less freq. pōpŭlo (populor most common) (not implying such wholesale destruction as preced.): the weevil r.s a huge heap of grain, populat (poet.) ingentem farris acervum curculio, Virg. G. 1, 185: he r.d the fields by night, noctu populabatur agros, Cic. Off. 1, 10, 33: provinces r.d, populatae provinciae, Cic. Caec. 3, 7. The strengthened part. form occurs, populabundus, engaged in ravaging: Liv. 1, 15. Comp. (1) dēpopulor, 1 (strengthened from simple verb): Liv. 33, 22: Caes. B. G. 7, 77 (depopulata Gallia). (2) perpopulor, 1 (to r. greatly): Liv. 22, 9 (perpopulato agro): ib. 34, 28 (perpopulatus omnia loca). (N.B.—Neither the simple verb nor the comps. should be used pass. except in p. part.)
+2.  pŏpŭlor, less freq. pŏpŭlo (populor most common) (not implying such wholesale destruction as preced.): the weevil r.s a huge heap of grain, populat (poet.) ingentem farris acervum curculio, Virg. G. 1, 185: he r.d the fields by night, noctu populabatur agros, Cic. Off. 1, 10, 33: provinces r.d, populatae provinciae, Cic. Caec. 3, 7. The strengthened part. form occurs, populabundus, engaged in ravaging: Liv. 1, 15. Comp. (1) dēpopulor, 1 (strengthened from simple verb): Liv. 33, 22: Caes. B. G. 7, 77 (depopulata Gallia). (2) perpopulor, 1 (to r. greatly): Liv. 22, 9 (perpopulato agro): ib. 34, 28 (perpopulatus omnia loca). (N.B.—Neither the simple verb nor the comps. should be used pass. except in p. part.)
 3.  răpio, dīrĭpio, 3: v. TO PILLAGE, PLUNDER.
 4.  vexo, 1 (to treat with all outrage, pillage and ransack): v. TO RANSACK (I., 3).
 
@@ -83018,7 +83013,7 @@ II.  Chiefly in moral sense:
 2.  pendo, pĕpendi, sum, 3: you r. little of it, that it has fallen to your lot, non magni pendis, quia contigit, Hor. S. 2, 4, 93.
 3.  appōno, pŏsui, pŏsĭtum, 3: r. as gain, lucro appone, Hor. Od. 1, 9, 15.
 4.  dēpŭto, 1: to r. as gain whatever may happen beyond one’s hope, quidquid praeter spem eveniat, omne id deputare esse in lucro, Ter. Phorm. 1, 5, 16.
-5.  rĕfĕro, rettŭli, rēlātum, 3: r.s in the number of the gods, in deorum numero refert, Cic. N. D. 1, 12, 29: (understand) that it is not on these terms that I have r.’d and will r. ..., me non ita disertos homines et retulisse in oratorum numerum et relaturum, id. Brut. 36, 137.
+5.  rĕfĕro, rettŭli, rĕlātum, 3: r.s in the number of the gods, in deorum numero refert, Cic. N. D. 1, 12, 29: (understand) that it is not on these terms that I have r.’d and will r. ..., me non ita disertos homines et retulisse in oratorum numerum et relaturum, id. Brut. 36, 137.
 6.  scrībo, psi, ptum, 3: r. this man among your crew, scribe tui gregis hunc, Hor. Ep. 1, 9, 13.
 7.  adscribo: do you r. me among such a number, adscribe me talem in numerum, Cic. Phil. 2, 13, 34.
 
@@ -83365,7 +83360,7 @@ A.  Trans.:
 11.  rĕvŏco, 1: r. your spirits, revocate animos, Virg. Aen. 1, 202: they r. their strength by food, victu revocant vires, ib. 214.
 12.  repeto, ivi and ii, ītum, 3: an opportunity of r.ing liberty, occasionem repetendae libertatis, Liv. 3, 49: a law about r.ing money, de pecuniis repetundis, Cic. Div. Caec. 5, 17.
 13.  ērĭgo, rexi, rectum, 3: he r.’d the state to the hope of liberty, civitatem ad spem libertatis erexit, Auct. pro dom. 10, 25.
-14.  in legal sense, to r. debts: ēvinco, vici, victum, 3: whether the whole matter be r.’d, or a part only, sive tota res evincatur, sive pars, Dig. 21, 2, 1 (de evictionibus): v. Smith, Dict. of Antiq. Phr.: to take steps to r. one’s debts, nomina sua exigere, Cic. Verr. 2, 1, 10, 28: the blind man r.’d his sight, caeco reluxit dies, Tac. H. 4, 81: to r. his senses, ad sanitatem reverti, Caes. B. G. 1, 42: the power of r.ing one’s senses, ad sanitatem redeundi potestas, Cic. Fam. 12, 10: r. yourself, ad te redi, Ter. Ad. 5, 3, 8: that the king had now r.’d himself, jam ad se redisse, Liv. 1, 41: to r. breath, respiro, Cic. Fin. 4, 23, 64: allow me to r. breath, that I may reply to you, sine respirare me, tibi ut respondeam, Pl. Pers. 3, 3, 11: r. life, revivo: so that he seemed to have r.’d life, ut revixisse videretur, Cic. N. D. 2, 38, 96: begin to r. life: rĕvīvisco, 3 incep.: Cic. Mil. 29, 79: not to be r.’d, irreparābilis, e: time not to be r.’d, irreparabile tempus, Virg. Georg. 3, 284: id. Aen. 10, 467.
+14.  in legal sense, to r. debts: ēvinco, vici, victum, 3: whether the whole matter be r.’d, or a part only, sive tota res evincatur, sive pars, Dig. 21, 2, 1 (de evictionibus): v. Smith, Dict. of Antiq. Phr.: to take steps to r. one’s debts, nomina sua exigere, Cic. Verr. 2, 1, 10, 28: the blind man r.’d his sight, caeco reluxit dies, Tac. H. 4, 81: to r. his senses, ad sanitatem reverti, Caes. B. G. 1, 42: the power of r.ing one’s senses, ad sanitatem redeundi potestas, Cic. Fam. 12, 10: r. yourself, ad te redi, Ter. Ad. 5, 3, 8: that the king had now r.’d himself, jam ad se redisse, Liv. 1, 41: to r. breath, respiro, Cic. Fin. 4, 23, 64: allow me to r. breath, that I may reply to you, sine respirare me, tibi ut respondeam, Pl. Pers. 3, 3, 13: r. life, revivo: so that he seemed to have r.’d life, ut revixisse videretur, Cic. N. D. 2, 38, 96: begin to r. life: rĕvīvisco, 3 incep.: Cic. Mil. 29, 79: not to be r.’d, irreparābilis, e: time not to be r.’d, irreparabile tempus, Virg. Georg. 3, 284: id. Aen. 10, 467.
 B.  Intrans.: in respect of health or strength:
 1.  rĕvălesco, lui, 3: Ov. Her. 21, 231: Laodicea ... r.’d by its own proper strength, propriis opibus revaluit, Tac. A. 14, 27.
 2.  convălesco: sick men do not all of them r., aegri non omnes convalescunt, Cic. N. D. 2, 4, 12: he fell into a disease from which he did not r., ex quo non convaluit, id. Fam. 13, 29.
@@ -83964,7 +83959,7 @@ refusal:
 4.  dētrectātio (a declining): a r. to serve in the army, d. militiae, Liv. 3, 69, ad init.: v. DECLINING. (N.B.—This is freq. confused with the preced., as in Liv. 6, 28.)
 5.  rĕpulsa (a rejection, repulse): to endure a r., r. pati, Ov. M. 2, 97: the pain of a r., dolor repulsae, id. ib. 3, 395.
 6.  rĕnūtus, ūs (a nod of dissent: perh. only once used): to answer by assent or r., nutu ac r. respondere, Plin. Ep. 1, 71.
-Phr.: bid a r. to be sent to him, jube ad illum renuntiari, Pl. Stich. 4, 2, 19: Cic.: the r. of a triumph was more glorious than any triumph itself, omni acto triumpho depositus triumphus clarior fuit, Liv. 2, 47, ad fin.: to make signs of r. with the hand, manu abnuere, id. 36, 14: to give any one the r. of a purchase, perh. *optionem emendi alicui dare: v. OPTION.
+Phr.: bid a r. to be sent to him, jube ad illum renuntiari, Pl. Stich. 4, 2, 19: Cic.: the r. of a triumph was more glorious than any triumph itself, omni acto triumpho depositus triumphus clarior fuit, Liv. 2, 47, ad fin.: to make signs of r. with the hand, manu abnuere, id. 36, 34: to give any one the r. of a purchase, perh. *optionem emendi alicui dare: v. OPTION.
 
 refuse (v.):
 1.  rĕcūso, 1 (to decline, reject an offer, deny a request: constr. with acc., de, acc. and inf., subj. after ne, quin, quominus, or absol.): to r. the friendship of the Romans, populi Romani amicitiam r., Caes. B. G. 1, 44: to r. tribute, r. de stipendio, id. ib.: his feet r. to carry his body, pedes ferre recusant corpus, Hor. S. 2, 7, 108: nor do I r. to go as your companion, nec tibi comes ire recuso, Virg. Aen. 2, 704: he r.’d to express his opinion, sententiam ne diceret recusavit, Cic. Off. 3, 27, 100. Join: non r., non abnuo, id. Mil. 36, 100.
@@ -84382,8 +84377,8 @@ A.  Lit.:
 7.  nĕcessĭtas (syn. of preced.): Cic. Rosc. Am. 24, 66.
 8.  consanguĭnĭtas (blood r.): nearly connected by r., consanguinitate propinquus, Virg. Aen. 2, 86.
 9.  gentīlĭtas (r. by bearing the same gentile name): the rights of race and r., stirpis et gentilitatis jura, Cic. de Or. 1, 39, 176.
-10.  conjunctio (connection): the r. of brothers, fratrum c., Cic. Off. 1, 17, 54: of marriage, id. Fam. 1, 7,
-11.  Join: necessitudo et c., id. Phil. 13, 5, 11. 11. germānĭtas (prop. brotherhood: hence, r. of kindred races; rare): owing to that r. they had a brotherly affection for them, ab ea germanitate fraternam sibi cum iis caritatem esse, Liv. 37, 56. Phr.: to be far removed in point of r., longissimo gradu esse, Just. Inst. 3, 6, 11: to be connected with any one by blood r., alicui sanguine cohaerere, Auct. in Quint. 8, 3, 75.
+10.  conjunctio (connection): the r. of brothers, fratrum c., Cic. Off. 1, 17, 54: of marriage, id. Fam. 1, 7, 11. Join: necessitudo et c., id. Phil. 13, 5, 11.
+11.  germānĭtas (prop. brotherhood: hence, r. of kindred races; rare): owing to that r. they had a brotherly affection for them, ab ea germanitate fraternam sibi cum iis caritatem esse, Liv. 37, 56. Phr.: to be far removed in point of r., longissimo gradu esse, Just. Inst. 3, 6, 11: to be connected with any one by blood r., alicui sanguine cohaerere, Auct. in Quint. 8, 3, 75.
 B.  Fig.:
 1.  cognātio: the natural r. of things that are far apart, distantium rerum naturalis c., Cic. Div. 2, 14, 34: the r. of studies and arts, c. studiorum et artium, id. Verr. 4, 37, 81: all the arts have a common bond, and are connected by r., omnes artes habent quoddam vinculum et quasi cognatione inter se continentur, id. Arch. 1, 2: to have a connection or r., habere aliquam necessitudinem aut c., id. Or. 56, 186.
 2.  affīnĭtas (union, connection): the r. of men’s bodies and minds, a. corporibus hominum mentibusque, Gell. 4, 13: Quint.
@@ -85405,8 +85400,8 @@ rescue (subs.): no exact equiv.: expr. by a verb or phr.: to come to the r. of h
 research: investīgātio: v. EXAMINATION, INQUIRY.
 
 resemblance:
-1.  sĭmĭlĭtūdo: a striking r., insignis s., Liv. 39, 53, ad init.: a perfect r., indiscreta s., Plin. 35, 10, 36, § 88: to bear some r. and likeness to the wise, s. quandam speciemque sapientium gerere, Cic. Off. 3, 4, 16: a kind of government which bears the nearest r. to monarchy, genus imperii proximum similitudini regiae, id. Rep. 2, 31.
-2.  vĭcīnĭtas or vĭcīnia (near likeness): these vices are excused on account of their r. to virtues, excusantur haec vitia vicinitate virtutum, Quint. 1, 5, 5: Plin.
+1.  sĭmĭlĭtūdo: a striking r., insignis s., Liv. 39, 53, ad init.: a perfect r., indiscreta s., Plin. 35, 10, 36, § 88: to bear some r. and likeness to the wise, s. quandam speciemque sapientium gerere, Cic. Off. 3, 4, 16: a kind of government which bears the nearest r. to monarchy, genus imperii proximum similitudini regiae, id. Rep. 2, 32.
+2.  vīcīnĭtas or vīcīnia (near likeness): these vices are excused on account of their r. to virtues, excusantur haec vitia vicinitate virtutum, Quint. 1, 5, 5: Plin.
 3.  instar, indecl. neut. subs. (poet. in this sense): what a strong r. there is in him! quantum i. in ipso, Virg. Aen. 6, 865: Cic.
 4.  assĭmŭlātio: a marvellous r., prodigiosa a., Plin. 11, 49, 109.
 5.  cognātio: v. RELATIONSHIP.
@@ -85538,7 +85533,7 @@ resistance:
 2.  rĕnīsus, ūs: id. ib.
 3.  rĕpulsus, ūs: the r. of a harder substance, r. durioris materiae, Plin. 8, 43, 68.
 4.  rĕpugnantia: v. OPPOSITION.
-5.  dĕfensio (as a milit. t. t.): v. DEFENCE.
+5.  dēfensio (as a milit. t. t.): v. DEFENCE.
 
 resistless:
 1.  invictus: v. IRRESISTIBLE, UNCONQUERABLE.
@@ -85815,7 +85810,7 @@ B.  Trans.: To cause to rest or depend:
 
 rested: rĕquiētus (part. and adj.: refreshed): the soldiers, r. and fresh, miles r., integer, Liv. 44, 38, ad fin.: Ov.
 
-resting: quiētus: the night had found them r., quietos nox habuerat, Tac. A. 1, 49: Cic.: v. QUIET, TRANQUIL. Phr.: r. in sleep, somno positus, Virg. Aen. 4, 527: r. (on a couch, etc.), reclīnis: v. RECLINING.
+resting: quiētus: the night had found them r., quietos nox habuerat, Tac. A. 1, 49: Cic.: v. QUIET, TRANQUIL. Phr.: r. in sleep, somno positus, Virg. Aen. 4, 527: r. (on a couch, etc.), reclinis: v. RECLINING.
 
 resting-place:
 1.  expr. by lŏcus (pl. lŏca) and qualifying words: to find no r., l. consistendi non reperire, Cic. Tusc. 4, 18, 42: a quiet r., tranquillus ad quietem l., id. Rep. 1, 4: a most quiet and peaceful r., l. quietis et tranquillitatis plenissimus, id. de Or. 1, 1, 2.
@@ -86212,7 +86207,7 @@ A.  Trans.:
 I.  To give back, restore:
 1.  reddo, dĭdi, dĭtum, 3: r. me my 10,000 sesterces, redde mihi X. sestertia, Catul. 102, 1: to r. is to give that which you owe to its owner on his request, r. est id quod debeas ei cujus est volenti dare, Sen. Ben. 7, 19, 1 (q. v.): to r. a thing “with interest,” quod acceperis majore mensura r., Cic. Off. 1, 15, 48.
 2.  restĭtuo, ui, ūtum, 3 (constr. with ad or dat.): v. RESTORE. Join: reddere et r., Ter. Eun. 4, 6, 8.
-3.  rĕfĕro, retŭli (rettŭli) rĕlātum, 3: to r. the stolen bowl, r. pateram surreptam, Cic. Div. 1, 25, 54.
+3.  rĕfĕro, retŭli (rettŭli) rĕlatum, 3: to r. the stolen bowl, r. pateram surreptam, Cic. Div. 1, 25, 54.
 4.  rĕmitto, mīsi, missum, 3 (to send back): r. me my napkin, mihi linteum remitte, Catul. 12, 11: I r. your proffered favour, vestrum vobis beneficium remitto, Caes. B. C. 2, 32, extr.
 5.  rĕdhĭbeo, 2 (a merc. t. t.): the slave may be r.’d according to the civil law, redhibeatur mancipium jure civili, Cic. Off. 3, 23, 91: Dig.: Pl.
 II.  To repay, give an equivalent for:
@@ -87650,8 +87645,8 @@ B.  The Cross: v. CROSS.
 
 roof:
 1.  tectum: the portico had advanced almost as far as the r., pene ad tectum pervenerat, Cic. Att. 4, 3: panelled r.s, tecta laqueata, Hor. Od. 2, 16, 12: a shingle r., tectum scandulare, Apul. Met. 3, 17, p. 137, Elm: a vaulted r., tectum testudineatum, Col. 12, 15, 1.
-2.  culmen (chiefly poet.): I mount up to the battlements of the r., evado ad summi fastigia culminis, Virg. Aen. 2, 458: the r.s of houses, domorum culmina, ib. 445: the r. had been taken off the temple, detractum culmen templo, Liv. 42,
-3.  Also, cŏlŭmen (rare): dwells on the r.s of the farmhouse, habitat in columinibus villae, Varr. R. R. 3, 7, 1. 3. fastīgium: v. GABLE.
+2.  culmen (chiefly poet.): I mount up to the battlements of the r., evado ad summi fastigia culminis, Virg. Aen. 2, 458: the r.s of houses, domorum culmina, ib. 445: the r. had been taken off the temple, detractum culmen templo, Liv. 42, 3. Also, cŏlŭmen (rare): dwells on the r.s of the farmhouse, habitat in columinibus villae, Varr. R. R. 3, 7, 1.
+3.  fastīgium: v. GABLE.
 Phr.: under the same r., sub isdem trabibus, Hor. Od. 3, 2, 28: dove-cotes in the r.s (lit. the tiles) columbaria in tegulis, Varr. R. R. 3, 7, 11: under Pericles’ r., in domo Periclis, Nep. Alc. 2: he will invite me under his r., hospitio invitabit, Cic. Phil. 12, 9: under my own r., domi meae, Cic. Fam. 13, 69; I rejoice that Brutus has been under my r., Brutum apud me fuisse gaudeo, id. Att. 15, 3: r-timbers, tigilli, Tib. 2, 1, 40.
 
 roof (v.):
@@ -88374,8 +88369,8 @@ II.  A regulation, precept, direction:
 2.  norma: the r. of the ancients, veterum n., Hor. Od. 2, 15, 12: a certain r. of reason, certa rationis n., Cic. Mur. 2, 2.
 3.  lex: a fixed r. for versification, versibus certa lex, Cic. Or. 58, 198: a grammatical r., l. grammatica, Gell. 13, 20.
 4.  praeceptum: some r.s must be laid down, pr. quaedam danda sunt, Cic. Off. 2, 13, 44: r.s for speaking, pr. dicendi, id. Brut. 76, 263.
-5.  praescriptum: observing these r.s, haec praescripta servans, Cic. Off. 1, 26, 92. Also, praescriptio: the r. of reason, praescriptio rationis, id. Tusc. 4, 9, 22: the r. of half an hour (for speaking), pr. semihorae, id. Rab. perd. 2,
-6.  Join: hanc normam, hanc regulam, hanc praescriptionem naturae, id. Acad. 4, 46, 140. 6. formŭla: Join: formula ratioque scribendi, Suet. Aug. 88.
+5.  praescriptum: observing these r.s, haec praescripta servans, Cic. Off. 1, 26, 92. Also, praescriptio: the r. of reason, praescriptio rationis, id. Tusc. 4, 9, 22: the r. of half an hour (for speaking), pr. semihorae, id. Rab. perd. 2, 6. Join: hanc normam, hanc regulam, hanc praescriptionem naturae, id. Acad. 4, 46, 140.
+6.  formŭla: Join: formula ratioque scribendi, Suet. Aug. 88.
 7.  instĭtūtum (standing r. or recognized principle): r.s of society, instituta civilia, Cic. Off. 1, 41, 148. Join: [oblitus] consuetudinis et instituti mei, id. Att. 4, 18, 1.
 8.  body of r.s, instĭtūtio: according to the r.s of art, ex institutione artis, Auct. ad Her. 3, 9, 16.
 9.  in same sense, disciplīna: Cic. Verr. 2, 3, 7.
@@ -89729,7 +89724,7 @@ scale (v.):
 I.  To take off the scales: desquāmo, 1: to s. fish, d. pisces, Pl. Aul. 2, 9, 1.
 II.  To climb by ladders: expr. by phr. with scālae, arum: to s. a rampart, vallum scalis ascendere, Caes. B. G. 5, 43: to s. the walls, s. positis muros ascendere, id. B. C. 1, 48: scalis scandere muros, in muros evadere, Liv. 29, 7: to take a town by s.ing the walls, oppidum scalis capere, id. 8, 29, ad fin.: v. ESCALADE: a machine for s.ing the walls, ascendens machina, Vitr. 10, 13 (19), 3.
 
-scalene: scălēnus, Auson. Idyll. 13, prooem. § 7: a s.-triangle, scālēnon (-um), Ps.-Boëth. Ars Geom. p. 407, ed. Teubn.
+scalene: scălēnus, Auson. Idyll. 13, prooem. § 7: a s.-triangle, scălēnon (-um), Ps.-Boëth. Ars Geom. p. 407, ed. Teubn.
 
 scaling-ladder: scālae, ārum: to mount the s.s, scalis egredi, Sall. J. 61: one or two s.s were broken, unae atque alterae s. comminutae, ib.: Caes.: Liv.: also ascensus, ūs, Vitr. 10, 13 (19), 8.
 
@@ -89924,7 +89919,7 @@ scepticism: perh. omnium assensionum retentio, Cic. Acad. 2, 24, 78 (assensio = 
 sceptre:
 1.  sceptrum: the royal s., s. regale, Ov. M. 5, 422: to receive the s., s. accipere, Virg. Aen. 7, 173. Fig.: (in this sense mostly pl.): wielding the s., sceptra tenens, ib. 1, 57: v. DOMINION, RULE.
 2.  scīpio, ōnis, m. (a staff): an ivory s., eburneus s., Val. Max. 4, 4, 5: Liv.
-3.  băcūlum (rare): a silver s., argenteum b., Flor. 3, 19, 10: of s.s used on the stage, Suet. Ner. 24.
+3.  băcŭlum (rare): a silver s., argenteum b., Flor. 3, 19, 10: of s.s used on the stage, Suet. Ner. 24.
 
 — -bearer: sceptūchus (an Eastern dignity), Tac. A. 6, 33: Liv.
 
@@ -89934,7 +89929,7 @@ sceptred:
 
 schedule: perh. ascriptio (an addition to a law): Cic. Caecin. 33, 95: v. APPENDIX, LIST. Or perh. scheda: v. SHEET.
 
-scheme (subs.) consīlium: v. PLAN.
+scheme (subs.) consĭlium: v. PLAN.
 
 — (v.): mōlior, 4: s.ing to usurp the throne, moliens de usurpando regno, Cic. Rep. 2, 35: also regnum m., Liv. 1, 47, ad init.: cf. ib. paulo infr., si Tanaquil ... tantum moliri potuisset animo: also in animo m., Vell. 2, 46. See also TO CONTRIVE, PLAN.
 
@@ -90341,7 +90336,7 @@ Phr.: the s. of the state, sentina (lit., bilge-water) reipublicae, Cic. Cat. 1,
 
 scurf (subs.):
 1.  furfur, ŭris, m. (a disease of the skin of the head common with children): oft. pl.: Plin. 26, 1, 2: also 20, 9, 39.
-2.  porrĭgo, ĭnis, f. (a cutaneous disease of the head; dandriff): Cels. 6, 2: Hor. S. 2, 3, 126 (caput porrigine foedum).
+2.  porrīgo, ĭnis, f. (a cutaneous disease of the head; dandriff): Cels. 6, 2: Hor. S. 2, 3, 126 (caput porrigine foedum).
 
 scurfy (adj.): porrīgĭnōsus: a s. head, caput p.: Plin. Val. (Forcell.): cf. preced. art.
 
@@ -90864,7 +90859,7 @@ sedateness:
 
 sedative (subs.): a medical term:
 1.  mītĭgātōrius (very rare): cf. Plin. 28, 6, 17.
-2.  expr. by circl. with dŏlōrem sēdăre, compescĕre (R. and A.).
+2.  expr. by circl. with dŏlōrem sēdāre, compescĕre (R. and A.).
 
 sedentariness: expr. by adj.: v. foll. art.
 
@@ -91801,7 +91796,7 @@ II.  To advance the interests of: prōmŏveo, mōvi, mōtum, 2: v. TO ADVANCE, P
 
 — in: i. e. to come on, begin to prevail:
 1.  incĭto, 1 (with pron. reflect.: to set in as a tide or a current: this word has the idea of rushing in with force): when the tide had s. in from the deep sea, quum ex alto se aestus incitavisset, Caes. B. G. 3, 12, init.: which way the force of the current had s. in, quo major vis aquae se incitavisset, ib. 4, 17, ad fin.
-2.  appĕto, īvi and ii, ītum, 4 (used of seasons): winter was setting in, hiems appetebat, Tac. Agr. 10, ad fin.: Liv.
+2.  appĕto, īvi and ii, ītum, 3 (used of seasons): winter was setting in, hiems appetebat, Tac. Agr. 10, ad fin.: Liv.
 
 — off:
 I.  To extol, praise: praedĭco, vendĭto: v. TO PRAISE, EXTOL.
@@ -92071,7 +92066,7 @@ I.  Absence of a shelter from light:
 II.  Fig., obscurity: Phr.: to cast anyone’s reputation into the s., alicujus nomini obficere, Liv. pref. init. (cf. ib.: in obscuro esse, to be in the s.): in sim. sense, res obscurare, opp. celebrare, Sall. Cat. 8.
 III.  An artificial shelter: umbrācŭlum: Ov. F. 2, 311: Mart.: v. PARASOL.
 IV.  A disembodied spirit:
-1.  ănīma (soul): we set his s. to rest with a tomb, animam sepulchro condimus, Virg. Aen. 3, 67: s.s of the good, piae animae, Hor. Od. 1, 10, 17.
+1.  ănĭma (soul): we set his s. to rest with a tomb, animam sepulchro condimus, Virg. Aen. 3, 67: s.s of the good, piae animae, Hor. Od. 1, 10, 17.
 2.  in pl. only, mānes, ium, m. (used both of the s.s of individuals, and collect. for the dead): the s. of Virginia at length had rest, m. Virginiae tandem quieverunt, Liv. 3, 58, extr.: to call up s.s., m. elicere, Hor. S. 1, 8, 29: Suet. Often called, in religious phraseology, Dii Manes: Cic. Leg. 2, 9, extr.: whence, in sepulch. inscrr. the abbreviation D. M. = Dis Manibus.
 3.  umbra (poet.): the monarch of the s.s, umbrarum rex, Ov. M. 7, 249: Virg. Plur. of the s. of a single person, matris agitabitur umbris, Virg. Aen. 6, 510. Hence, umbrifer, transporting s.s, epith. of Charon’s boat, u. linter, Albin.
 4.  sĭmŭlācrum (mere phantom): Virg.: Ov. Phr.: the house of s.s, domus exilis Plutonia, Hor. Od. 1, 4, 17.
@@ -93566,8 +93561,8 @@ sightly: vĕnustus, dĕcōrus, pulcher, formōsus, etc.: v. BECOMING, BEAUTIFUL.
 
 sign (subs.):
 I.  Mark, indication:
-1.  usu. equiv. signum: (blushing) the s. of modesty, s. pudoris, Ter. Andr. 5, 3, 7: the s.s (symptoms) are in favour of recovery, s. esse ad salutem, ib. 3, 2,
-2.  foll. by acc. and inf.: s. that a thing is so and so, Nep. Att. 17. 2. indĭcium (something which naturally points to a certain conclusion, whereas signum may denote a thing in itself purely arbitrary): s.s and traces of poisoning, indicia et vestigia veneni, Cic. Clu. 10, 30: v. PROOF.
+1.  usu. equiv. signum: (blushing) the s. of modesty, s. pudoris, Ter. Andr. 5, 3, 7: the s.s (symptoms) are in favour of recovery, s. esse ad salutem, ib. 3, 2, 2. foll. by acc. and inf.: s. that a thing is so and so, Nep. Att. 17.
+2.  indĭcium (something which naturally points to a certain conclusion, whereas signum may denote a thing in itself purely arbitrary): s.s and traces of poisoning, indicia et vestigia veneni, Cic. Clu. 10, 30: v. PROOF.
 3.  insigne, is, n. (usu. denoting some outward badge or mark, always something conspicuous): cf. Cic. de Or. 3, 33, 133, quod erat insigne, eum qui ita faceret, facere..., where it refers to a man advertising himself by walking in the forum: v. MARK.
 4.  nŏta: v. MARK.
 5.  vestīgium: v. TRACE.
@@ -97316,8 +97311,8 @@ sow-bread: perh. cyclămīnos, i, f., may serve: Plin. 25, 9, 67, § 114: *Cycla
 sow-thistle: sonchus (= σόγχος): Plin. 22, 22, 44, § 68: *Sonchus oleraceus, and S. asper, Linn.
 
 sow (v.):
-1.  sĕro, sēvi, sătum, 3: to s. grain, frumenta s., Caes. B. G. 5, 14: one must s. vetch, serendum viciam, Varr. R. R. 1, 32,
-2.  Also, of the ground s.n: that field of yours is to be s.n, iste serendus ager, Ov. A. A. 2, 668: to s. furrows, s. sulcos, Tib. 2, 3, 73. Fig.: to s. civil broils, civiles discordias s., Liv. 3, 40, post med.: cf. causam discordiarum s., Suet. Cal. 26, ad fin. 2. sēmĭno, 1 (rare in this sense): to s. spelt, wheat, barley, adoreum, triticum s., Col. 2, 8, extr. Also of the ground s.n: to s. a field, agrum s., id. 2, 4, extr.
+1.  sĕro, sēvi, sătum, 3: to s. grain, frumenta s., Caes. B. G. 5, 14: one must s. vetch, serendum viciam, Varr. R. R. 1, 32, 2. Also, of the ground s.n: that field of yours is to be s.n, iste serendus ager, Ov. A. A. 2, 668: to s. furrows, s. sulcos, Tib. 2, 3, 73. Fig.: to s. civil broils, civiles discordias s., Liv. 3, 40, post med.: cf. causam discordiarum s., Suet. Cal. 26, ad fin.
+2.  sēmĭno, 1 (rare in this sense): to s. spelt, wheat, barley, adoreum, triticum s., Col. 2, 8, extr. Also of the ground s.n: to s. a field, agrum s., id. 2, 4, extr.
 3.  consĕro, sēvi, sĭtum, 3: to s. arable lands with corn, (sola) frumento c., Curt. 7, 4, post med.: a field carefully s.n, ager diligenter consitus, Cic. Sen. 17, 59.
 4.  dissĕro, no perf., sĭtum, 3: the Caecilian lettuce is s.n properly in January, (lactuca) Caeciliana mense Januario recte disseritur, Col. 11, 3, 26. Fig.: a portion of the vital principle s.n throughout the whole body, dissita pars animae per totum corpus, Lucr. 3, 144.
 5.  insĕro, sēvi, sĭtum, 3 (rare in this sense): if the corn is not s.n, si frumentum non inseritur, Col. 5, 7, 3.
@@ -97993,7 +97988,7 @@ split (subs.): fissūra: Col. Also sometimes (esp. in augury, of a divided liver
 
 split (part. adj.):
 1.  fissus (cloven): Lucr.: Suet.
-2.  fissĭlis, e (usu. = that may be cloven): Col. 9, 1, ad init. Comicē: to have one’s head s., fissile caput habere, Pl. Aul. 3, 2, 26.
+2.  fissĭlis, e (usu. = that may be cloven): Col. 9, 1, ad init. Comicé: to have one’s head s., fissile caput habere, Pl. Aul. 3, 2, 26.
 3.  bĭsulcus (cloven): Virg.
 
 splutter (v.): i. e. to speak hastily and confusedly: nearest word, balbutire: v. TO STAMMER. More precisely, balba ac perturbata voce loqui: voce non explanabili sed balbutienti et perturbata et verborum inefficaci uti: cf. Sen. Ir. 1, 3, 5.
@@ -98085,7 +98080,7 @@ III.  Diversion in the field, hunting: vēnātio: v. HUNTING.
 
 sport (v.):
 1.  lūdo, 3: v. TO PLAY.
-2.  lascīvio, ĭi, ĭtum, 4 (to frolic as young animals do): Ov.: v. TO FRISK.
+2.  lascīvio, ĭi, ītum, 4 (to frolic as young animals do): Ov.: v. TO FRISK.
 
 sportive:
 1.  jŏcōsus (prop. of language only): to sing s. words, j. canere verba, Ov. F. 6, 692: s. echo, j. imago, Hor. Od. 1, 12, 3. Also of acts: s. theft, j. furtum, ib. 1, 10, 8.
@@ -98639,8 +98634,8 @@ II.  To wager:
 stale (adj.):
 1.  vĕtus, ĕris: that’s the s. old song, vetera vaticinamini, Pl. Ps. 1, 3, 144: cf. id. Mil. 3, 1, 154: s. and old-fashioned talk, oratio vetus et antiqua, Pl. Mil. 3, 1, 154.
 2.  obsŏlētus: the (names) are common and s., vulgaria et o. sunt, Cic. Quint. 18, 56.
-3.  vulgātus: all subjects are now grown s., omnia jam vulgata, Virg. G. 3,
-4.  Prov.: stale repetitions, crambe bis repetita, Juv. 7, 154. 4. văpīdus, (of wine): cf. Pers. 148.
+3.  vulgātus: all subjects are now grown s., omnia jam vulgata, Virg. G. 3, 4. Prov.: stale repetitions, crambe bis repetita, Juv. 7, 154.
+4.  văpīdus, (of wine): cf. Pers. 148.
 5.  mucīdus: s. crusts of bread, mucida panis frusta, Juv. 14, 128: s. wine, mucida vina, Mart. 8, 6.
 Phr.: the business has grown s., refrixit res, Ter. Ad. 2, 2, 25: the matter is not yet s., res jam calet, Pl. Poen. 4, 2, 92.
 
@@ -99029,7 +99024,7 @@ II.  A body politic:
 1.  cīvĭtas, tātis, f.: the councils and assemblages of men associating together on principles of law, which are called s.s, concilia coetusque hominum jure sociati, quae civitates appellantur, Cic. Rep. 6, 13: he convinced the s., civitati persuasit, Caes. B. G. 1, 2.
 2.  rēs pūblĭca, or respūblĭca, rei publicae, f.: the whole constitution of the s. is revolutionised, commutata est ratio rei totius publicae, Cic. Att. 1, 8: to do one’s duty to the s., reipublicae officium praestare, Caes. B. G. 4, 25.
 3.  regnum: (when governed by a king): pass.
-4.  impĕrium: (with regard to the power possessed by the s.): v. KINGDOM, EMPIRE. Phr.: to take part in the administration of the s., ad rempublicam accedere, Cic. Rosc. Am. 1, 3: rempublicam attingere, id. Att. 2, 22: rempublicam capessere, id. Sest. 6, 14: also, rempublicam administrare, gerere, Cic.: to guide the helm of s., gubernacula reipublicae tractare, Cic. Sest. 9, 20: to sit at the helm of s., ad gubernacula reip. sedere, id. Rosc. Am. 18, 51: to desert the helm of s., recedere a gubernaculis, id. Fam. 16, 27: abjicere gubernacula, Val. Max. 7, 6, 1: to commit the entire management of the s. to any one, permittere omnem remp. alicui, Cic. Cat. 1, 2: to endanger the s., labefactare remp., id. Fin. 1, 13, 43: to the great detriment of the s., pessimo publico, Varr. R. R. 1, 13: a revolution in the s., mutatio rerum, Cic. Att. 83: conversio rerum publicarum, id. Div. 2, 2, 6: the serious misfortune of the s., gravis casus civitatis, ib.: a s. office, măgistrātus, ūs, m.: hŏnor, ōris, m.: reipublicae munus, Cic. de Or. 1, 45: a minister of s. (under a king), amicus regis, Nep. de Reg. 3, 1: a speech on s. affairs, civilis oratio, Cic. Or. 9, 30: business of the s., nĕgōtium, or, publicum negotium, cf. id. Off. 3, 1: s. papers or records, tabulae publicae, Liv. 26, 35: literae publicae, Caes. B. G. 5, 47: robes of s., insignia magistratuum, Sall. C. 51: insignia dignitatis, Cic. Phil. 2, 41, 105: forensia, Suet. Aug. 73: toga purpurea (royal), Cic. Phil. 2, 34, 85: a secret of s., aliquid arcani, Liv. 23, 22: mystērium, Cic. Att. 4, 18: s. sacrifices, sacrificia publica, Caes. B. G. 6, 12: or, sacra publica: the revenues of the s., vectīgālia: fiscus: pecunia vectigalis, Cic. Verr. 1, 35, 89: v. REVENUE: to make the property of the s., pūblĭco, 1: in publicum aliquid redigere, Liv. 4, 15: v. CONFISCATE: to feast at the cost of the s., de publico convivari, Cic. Verr. 3, 44, 105.
+4.  impĕrium: (with regard to the power possessed by the s.): v. KINGDOM, EMPIRE. Phr.: to take part in the administration of the s., ad rempublicam accedere, Cic. Rosc. Am. 1, 3: rempublicam attingere, id. Att. 2, 22: rempublicam capessere, id. Sest. 6, 14: also, rempublicam administrare, gerere, Cic.: to guide the helm of s., gubernacula reipublicae tractare, Cic. Sest. 9, 20: to sit at the helm of s., ad gubernacula reip. sedere, id. Rosc. Am. 18, 51: to desert the helm of s., recedere a gubernaculis, id. Fam. 16, 27: abjicere gubernacula, Val. Max. 7, 6, 1: to commit the entire management of the s. to any one, permittere omnem remp. alicui, Cic. Cat. 1, 2: to endanger the s., labefactare remp., id. Fin. 1, 13, 43: to the great detriment of the s., pessimo publico, Varr. R. R. 1, 13: a revolution in the s., mutatio rerum, Cic. Att. 83: conversio rerum publicarum, id. Div. 2, 2, 6: the serious misfortune of the s., gravis casus civitatis, ib.: a s. office, măgistrātus, ūs, m.: hŏnor, ōris, m.: reipublicae munus, Cic. de Or. 1, 45: a minister of s. (under a king), amicus regis, Nep. de Reg. 3, 1: a speech on s. affairs, civilis oratio, Cic. Or. 9, 30: business of the s., nĕgōtium, or, publicum negotium, cf. id. Off. 3, 1: s. papers or records, tabulae publicae, Liv. 26, 36: literae publicae, Caes. B. G. 5, 47: robes of s., insignia magistratuum, Sall. C. 51: insignia dignitatis, Cic. Phil. 2, 41, 105: forensia, Suet. Aug. 73: toga purpurea (royal), Cic. Phil. 2, 34, 85: a secret of s., aliquid arcani, Liv. 23, 22: mystērium, Cic. Att. 4, 18: s. sacrifices, sacrificia publica, Caes. B. G. 6, 12: or, sacra publica: the revenues of the s., vectīgālia: fiscus: pecunia vectigalis, Cic. Verr. 1, 35, 89: v. REVENUE: to make the property of the s., pūblĭco, 1: in publicum aliquid redigere, Liv. 4, 15: v. CONFISCATE: to feast at the cost of the s., de publico convivari, Cic. Verr. 3, 44, 105.
 III.  Magnificence, splendour: sŭperbia, magnĭfĭcentia: v. SPLENDOUR, GRANDEUR.
 
 state (v.): to declare:
@@ -99444,7 +99439,7 @@ stiff:
 I.  Rigid:
 1.  rĭgĭdus: s. oaks, r. quercus, Virg. E. 6, 28.
 2.  rĭgens, ntis: the earth s. with frost, tellus bruma r., Petr. 132: limbs growing s. as life departs, membra fugiente rigentia vita, Luc. 2, 25.
-3.  rĭgŏrātus (late): s. vine layers, r. traduces, Plin. 17, 25, 35. Phr.: a s. neck (medical), dolor inflexibilis (opisthotonos), id. 28, 12, 52.
+3.  rĭgōrātus (late): s. vine layers, r. traduces, Plin. 17, 25, 35. Phr.: a s. neck (medical), dolor inflexibilis (opisthotonos), id. 28, 12, 52.
 II.  Fig.: Formal, starched: rĭgĭdus, horrĭdus, diffĭcĭlis: (s. and formal with his equals, inter pares difficilis, Tac. A. 11, 21): dūrus, arrŏgans: v. FORMAL. Phr.: to walk with a s. deportment, cervice rigida et obstipa incedere, Suet. Tib. 68: assuming a s. demeanour, in arrogantiam compositus, Tac. Agr. 42.
 
 stiffen:
@@ -102009,8 +102004,8 @@ sumptuary (regulating expense): sumptuārius: a s. law, lex s., Cic. Att. 13, 7,
 sumptuous:
 1.  sumptuōsus: s. suppers, s. coenae, Cic. Fam. 9, 23: s. games, s. ludi, id. Q. Fr. 3, 8, 6.
 2.  dapsĭlis, e: s. expense, d. sumptus, Pl. Most. 4, 2, 66: s. dowries, d. dotes, id. Aul. 2, 1, 45.
-3.  appărātus: to entertain with a s. banquet, a. accipere epulis, Liv. 23,
-4.  Join: most s. games, ludi apparatissimi et magnificentissimi, Cic. Sest. 54, 116. 4. ŏpĭpărus: s. Athens, o. Athenae, Pl. Pers. 4, 4, 1: s. presents, o. munera, App. M. 5, p. 165 (p. 106, Bipont. ed.).
+3.  appărātus: to entertain with a s. banquet, a. accipere epulis, Liv. 23, 4. Join: most s. games, ludi apparatissimi et magnificentissimi, Cic. Sest. 54, 116.
+4.  ŏpĭpărus: s. Athens, o. Athenae, Pl. Pers. 4, 4, 1: s. presents, o. munera, App. M. 5, p. 165 (p. 106, Bipont. ed.).
 5.  lautus: a very s. banquet, lautiores epulae, Stat. S. 1, 6, 32: a most s. supper, lautissima coena, Plin. Ep. 9, 17: v. also SPLENDID, SUPERB, LUXURIOUS.
 6.  conquīsītus, exquīsītus (v. CHOICE, adj., I.).
 
@@ -102771,8 +102766,8 @@ II.  To support, maintain:
 4.  ălo, ălui, ălĭtum, 3: v. MAINTAIN, NOURISH.
 III.  To bear, bear up against:
 1.  sustĭneo, 2: to s. labours, labores s., Cic. Rep. 1, 3.
-2.  fero, tŭli, lātum,
-3.  Join: ferre et sustinere, id. Tusc. 5, 6, 16. 3. sustento, 1: to s. the extremity of famine, extremam famem s., Caes. B. G. 7, 17: the defence was with difficulty s.’d, aegre sustentatum est, ib. 2, 6. Phr.: we have s.’d a severe defeat, pugna magna victi sumus, Liv. 22, 7: to s. a loss, facere damnum, Pl. Capt. 2, 2, 77: ferre damna, Ov. Her. 15, 64: jacturam facere, Cic. Fin. 2, 24, 79: jacturam pati, Col. praef. 1, 1: v. SUFFER.
+2.  fero, tŭli, lātum, 3. Join: ferre et sustinere, id. Tusc. 5, 6, 16.
+3.  sustento, 1: to s. the extremity of famine, extremam famem s., Caes. B. G. 7, 17: the defence was with difficulty s.’d, aegre sustentatum est, ib. 2, 6. Phr.: we have s.’d a severe defeat, pugna magna victi sumus, Liv. 22, 7: to s. a loss, facere damnum, Pl. Capt. 2, 2, 77: ferre damna, Ov. Her. 15, 64: jacturam facere, Cic. Fin. 2, 24, 79: jacturam pati, Col. praef. 1, 1: v. SUFFER.
 IV.  To sustain a character or part: to s. the principal character (in a play), primas partes agere, Ter. Ph. prol. 27: discere partes (of an actor), id. Heaut. prol. 10. Fig.: to s. the part of friend, amicum agere, Tac. H. 1, 30: to s. the part of an emperor, principem gerere, Plin. Pan. 44.
 
 sustenance: victus, ūs, m.: Cic.: Hor.: v. NOURISHMENT, SUPPORT.
@@ -103012,7 +103007,7 @@ swelling (subs.):
 Phr.: to reduce a s., sedare tumorem, id. 20, 16, 61, § 169: an inflamed s., rubicundus tumor, id. 20, 25, 59, § 126: what is this s. on your neck? quid hoc in collo tibi tumet? Pl. Pers. 2, 5, 11: v. TUMOUR.
 
 swerve:
-1.  declīno, 1: to s. from a straight course, recta regione viaī d., Lucr. 2, 249.
+1.  declīno, 1: to s. from a straight course, recta regione viaï d., Lucr. 2, 249.
 2.  dēvertor, sus, 3: dēcēdo, ssi, 3: v. DECLINE, DEPART.
 
 swift (subs.): a bird: ăpūs, ŏdis, m.: Plin. 10, 39, 55, § 114. (Cypselus apus, Linn.).
@@ -103804,7 +103799,7 @@ tamable: dŏmābĭlis: Hor. Od. 4, 14, 41: Ov. M. 9, 253.
 tamarind: *Tamarindus officinalis, Linn.
 
 tamarisk:
-1.  tămărix, ĭcis, f. (the t. gallica, Linn.): Lucan 9, 917: Col. It is also called tămărīce (Plin.), and tămăriscus (Pall.).
+1.  tămărix, īcis, f. (the t. gallica, Linn.): Lucan 9, 917: Col. It is also called tămărīce (Plin.), and tămăriscus (Pall.).
 2.  my̆rīcē, ēs, or my̆rīca, cae (μυρίκη): Virg. Ecl. 8, 54.
 3.  brya silvestris, Plin. 13, 21, 37: (some consider this the t. Africana or orientalis).
 
@@ -104309,7 +104304,7 @@ tear away or off:
 1.  āvello, velli or vulsi, vulsum, 3: stones torn away from the mountains, saxa montibus avulsa, Lucr. 4, 138: to t. away the head from the shoulders, caput humeris a., Virg. Aen. 2, 558: to t. one away from the embraces of his mother, aliquem de matris complexu a. atque abstrahere, Cic. Fontei. 17, 36: also without de, Virg. Aen. 4, 616: v. TEAR ASUNDER.
 2.  abscindo, scĭdi, scissum, 3: to t. the tunic from his breast, tunicam a pectore a., Cic. Verr. 5, 1, 3: having torn away her golden tresses, flaventes abscissa comas, Virg. Aen. 4, 590: to t. the robe from his shoulders, humeris a. vestem, id. ib. 5, 685.
 3.  răpio, pui, ptum, 3 (to snatch away): the wind t.s away the leaves from the lofty tree, frondes alta rapit arbore ventus, Ov. M. 3, 730: to t. away the bars from the door-post, r. repagula de posti, id. 5, 120: Naso torn away from home (i. e. an exile), Naso raptus, id. Pont. 4, 16, 1.
-4.  dērĭpio, rĭpui, reptum, 3 (to t. down, off, or away): to t. any one away from the altar, d. aliquem de ara, Pl. Rud. 3, 6, 2: to t. away the garment from one’s breast, d. vestem a pectore, Ov. M. 9, 637: to t. the covering off one’s shoulders, velamina ex humeris d., id. ib. 6, 567.
+4.  dērĭpio, ripui, reptum, 3 (to t. down, off, or away): to t. any one away from the altar, d. aliquem de ara, Pl. Rud. 3, 6, 2: to t. away the garment from one’s breast, d. vestem a pectore, Ov. M. 9, 637: to t. the covering off one’s shoulders, velamina ex humeris d., id. ib. 6, 567.
 5.  praerĭpio, rĭpui, reptum, 3 (prop. to seize before another): to t. away thy father from thee, p. patrem tuum tibi, Pl. Men. 5, 9, 21.
 6.  praevello, velli or vulsi, vulsum, 3 (to t. away before): Laber.: Tert.: v. SNATCH AWAY.
 
@@ -105114,7 +105109,7 @@ theoretical:
 1.  rătiōnālis: t. science, r. disciplina, Cels. praef. (opp. to usus, experimenta).
 2.  contemplātīvus: t. philosophy, c. philosophia, Sen. Ep. 95, 10 (opp. to activa): v. SPECULATIVE.
 3.  cănŏnĭcus: Plin.: Vitr.
-4.  more usu. expr. by phr.: cf. THEORY, and the foll.: ars ... posita in inspectione id est cognitione et aestimatione rerum ... ipso rei cujus studium habet intellectu contenta, quae θεωρητική vocatur, Quint. 2, 18, 1: neque est res ulla quae non ad cognoscendi (t.) aut ad agendi (practical) vim referatur, Cic. de Or. 3, 29, 111.
+4.  more usu. expr. by phr.: cf. THEORY, and the foll.: ars ... posita in inspectione id est cognitione et aestimatione rerum ... ipso rei cujus studium habet intellectu contenta, quae θεωρητικὴ vocatur, Quint. 2, 18, 1: neque est res ulla quae non ad cognoscendi (t.) aut ad agendi (practical) vim referatur, Cic. de Or. 3, 29, 111.
 
 theoretically: expr. by phr.: it cannot be t. maintained, scientia teneri non potest, Cic. Rep. 1, 2.
 
@@ -109286,7 +109281,7 @@ unanswerable:
 5.  non rĕfellendus: v. Ov. Met. 1, 758.
 6.  irrĕfūtābĭlis (late only): Arnob. 4, p. 390, Gauthier [p. 174, Herald].
 7.  nĕcessārius: an u. conclusion, necessaria conclusio, Cic. Top. 16, 60.
-Phr.: arguments which seem to me u., quae mihi non videntur posse convelli, Cic. Div. 1, 51, 117: u. arguments, firma ad probandum, id. Brut. 79, 272: seeing that these arguments are u., quum tu horum nihil refelles, Ter. Phorm. 1, 2, 80: we are ashamed that these reproaches are u., pudet haec opprobria ... non potuisse refelli, Ov. Met. 1, 758: are my arguments u.? vincon’ argumentis? Pl. Amph. 1, 1, 280.
+Phr.: arguments which seem to me u., quae mihi non videntur posse convelli, Cic. Div. 1, 51, 117: u. arguments, firma ad probandum, id. Brut. 78, 272: seeing that these arguments are u., quum tu horum nihil refelles, Ter. Phorm. 1, 2, 80: we are ashamed that these reproaches are u., pudet haec opprobria ... non potuisse refelli, Ov. Met. 1, 758: are my arguments u.? vincon’ argumentis? Pl. Amph. 1, 1, 280.
 
 unanswerably: plāne: he proved u., is plane probabat, Cic. Att. 14, 20, 3: v. COMPLETELY, FULLY, ENTIRELY.
 
@@ -109834,7 +109829,7 @@ unchangeable:
 7.  immōbĭlis, e: u. loyalty, i. pietas erga principem, Suet. Vitell. 3.
 8.  rătus, part. of reor: the u. order of the stars, rati astrorum ordines, Cic. N. D. 2, 38, 97.
 9.  perpĕtuus: Join: perennes atque perpetui cursus stellarum, ib. 2, 21, 55.
-10.  indēclĭnābĭlis, e (late): an u. spirit, animus i., Sen. Ep. 66, 13.
+10.  indēclīnābĭlis, e (late): an u. spirit, animus i., Sen. Ep. 66, 13.
 Phr.: the man of u. purpose, vir tenax propositi, Hor. Od. 3, 3, 1: nothing is u., nihil semper suo statu manet, Cic. N. D. 1, 12, 29: v. ONE, SAME, CONSTANT, ETERNAL.
 
 unchangeableness: immūtābĭlĭtas: v. IMMUTABILITY.
@@ -110064,7 +110059,7 @@ uncommon:
 6.  exĭmius (always in good sense): u. virtues, eximiae virtutes, Cic. Fin. 1, 13, 42: the u. height of mountains (late in this sense), eximia altitudo, Sen. N. Q. 4, 11, 1.
 7.  egrĕgius (usu. in good sense): an u. disposition, egregia indoles, Cic. de Or. 2, 29, 131.
 8.  insignis, e (in good and bad sense): Ter. Eun. 5, 6, 31: v. UNCOMMONLY.
-9.  singŭlāris, e: incredible and u. affection, incredibilis et singularis amor, Cic. de Or. 3, 4, 11.
+9.  singŭlāris, e: incredible and u. affection, incredibilis et singularis amor, Cic. de Or. 3, 4, 13.
 10.  mīrus (marvellous): mira alacritas, id. Att. 2, 7.
 11.  mīrĭfĭcus: u. experience in war, m. usus in re militari, id. Sest. 5, 12.
 12.  ēnormis, e (out of proportion): u. height, enormis proceritas, Suet. Vitell. 17.
@@ -111225,8 +111220,8 @@ unfamiliar:
 unfashionable: expr. by contra ea quae in consuetudine probantur, Cic. Acad. 4, 24, 75: contra morem consuetudinemque, id. Off. 1, 41, 148: v. UNCOMMON, HOMELY.
 
 —, to be:
-1.  obsŏleo, ui, or ēvi, ētum,
-2.  To become: obsolesco: Cic. Inv. 1, 26, 39. 2. a politiore elegantia abhorreo: id. Fin. 1, 2, 4.
+1.  obsŏleo, ui, or ēvi, ētum, 2. To become: obsolesco: Cic. Inv. 1, 26, 39.
+2.  a politiore elegantia abhorreo: id. Fin. 1, 2, 4.
 Phr.: an u. art, ars, cujus usus vulgaris communisque non sit, ib. 3, 1, 3.
 
 unfashioned:
@@ -111515,7 +111510,7 @@ unfruitfulness:
 unfulfilled:
 1.  inānis, e: an u. promise, promissum inane, Ov. Fast. 3, 685.
 2.  vānus: Tac. A. 3, 16.
-3.  irrĭtus: Catull. Epith. Pel. 59.
+3.  irrĭtus: Catul. Epith. Pel. 59.
 4.  infectus: to make offers u. (not to fulfil them): dona infecta facere, Pl. Most. 1, 3, 27.
 5.  fallax: u. hopes, spes fallaces, Cic. Mil. 34, 94.
 Phr.: bound by an u. promise or vow, voti reus, Virg. Aen. 5, 236: v. Macrob. Sat. 3, 2, 6. To be unfulfilled.
@@ -111710,8 +111705,8 @@ unhealthily: insălūbrĭter: and expr. by adj.: v. UNHEALTHY.
 
 unhealthiness:
 I.  Unhealthy condition:
-1.  vălētudo: the season had tried the army with u., exercitum valetudine tentaverat, Caes. B. C. 3,
-2.  Phr.: extreme u., tenuis aut nulla potius valetudo, Cic. Sen. 11, 35: infirma atque aegra valetudo, id. Brut. 48, 180: totius valetudinis conquassatio et perturbatio, id. Tusc. 4, 13, 29. 2. mala valetudo: u. of mind, m. v. animi, id. Tusc. 4, 37, 80.
+1.  vălētudo: the season had tried the army with u., exercitum valetudine tentaverat, Caes. B. C. 3, 2. Phr.: extreme u., tenuis aut nulla potius valetudo, Cic. Sen. 11, 35: infirma atque aegra valetudo, id. Brut. 48, 180: totius valetudinis conquassatio et perturbatio, id. Tusc. 4, 13, 29.
+2.  mala valetudo: u. of mind, m. v. animi, id. Tusc. 4, 37, 80.
 3.  invaletudo: id. Att. 7, 2.
 4.  aegrĭtūdo: id. Tusc. 3, 13, 28.
 5.  aegrōtātio: ib. 4, 13, 29.
@@ -112669,7 +112664,7 @@ unseasonably:
 6.  intempestīvĭter: Gell.: intempŏrālĭter: Coel. Aur. Acting u.: intempestīvus: geese u. making their incessant cackling, anseres continuo clamore i., Plin. 18, 35, 87.
 
 unseasoned:
-I.  Of food: non condĭtus: v. TO SEASON.
+I.  Of food: non condītus: v. TO SEASON.
 II.  Of timber:
 1.  hūmĭdus: ships hastily made of unseasoned timber, (naves) factae subito ex h. materia, Caes. B. C. 1, 58.
 2.  vĭrĭdis, e: of u. timber, ex v. materia, Liv. 29, 1, med.
@@ -114422,7 +114417,7 @@ II.  Fig.: to discuss, publish: *in medium profĕro, tŭli, latum, irreg.: v. TO
 ventilation:
 I.  Lit.:
 1.  ventĭlātio (exposing to the air): of grapes: Plin. 23, 1, 6.
-2.  perflātus, ūs: let v. be secured by opening the windows, fenestris patentibus sic ut p. aliquis accedat, Cels. 3, 19: a place with good v., locus perflābĭlis, Pall.: v. preced. art.
+2.  perflātus, ûs: let v. be secured by opening the windows, fenestris patentibus sic ut p. aliquis accedat, Cels. 3, 19: a place with good v., locus perflābĭlis, Pall.: v. preced. art.
 II.  Fig.: discussion, publication: perh. pătĕfactio: would usually be expr. by part. or verb: v. DISCUSSION, etc.
 
 ventilator: perh. fŏrāmen: v. VENT.
@@ -114500,7 +114495,7 @@ veracious:
 
 veraciously:
 1.  vērē (truly): Cic.: I speak most v., verissime loquor, id. Att. 5, 21, 7.
-2.  vērācĭter: Plaut. acc. to Prisc.: Aug.
+2.  vērācĭter; Plaut. acc. to Prisc.: Aug.
 3.  vērĭdĭcē: Amm.: Aug.
 
 veracity:
@@ -114667,7 +114662,7 @@ III.  Of the mind: perh.
 
 verse:
 I.  A metrical line:
-1.  versus, ūs (prop. any line): all his v.s are beautiful and polished, omnes apud hunc ornati elaboratique sunt v., Cic. Or. 11, 36: more than four heroic v.s, plus quatuor herois v., id. Leg. 2, 27, 68: I said that his v.s ran rudely, incomposito dixi pede currere versus, Hor. S. 1, 10, 1.
+1.  versus, ûs (prop. any line): all his v.s are beautiful and polished, omnes apud hunc ornati elaboratique sunt v., Cic. Or. 11, 36: more than four heroic v.s, plus quatuor herois v., id. Leg. 2, 27, 68: I said that his v.s ran rudely, incomposito dixi pede currere versus, Hor. S. 1, 10, 1.
 2.  versĭcŭlus: more polished and smoother v.s, v. magis facti et mollius euntes, Hor. S. 1, 10, 58: Cic.: a set of two, four, verses, distĭchon, tetrastĭchon: Mart.: Quint. Phr.: contented with merely writing v.s which can be scanned, pedibus quid claudere senis, hoc tantum contentus, Hor. S. 1, 10, 59: v. TO VERSIFY.
 II.  Poetry:
 1.  versus: when he had betaken himself to v., quum se mente ac voluntate conjecisset in v., Cic. de Or. 3, 50, 194: in pl., from Greek v., ex v. Graecis, id. Arch. 10, 23.
@@ -115856,7 +115851,7 @@ II.  Fig.: lively, active:
 6.  ălăcer: v. BRISK, ACTIVE.
 7.  ācer: v. KEEN, ARDENT.
 8.  promptus (ready): I am glad you are v., te esse animo prompto ad jocandum valde me juvat, Cic. Q. Fr. 2, 13, 1: v. READY.
-9.  hĭlăris, e (-ŭs): v. CHEERFUL.
+9.  hĭlăris, e (-us): v. CHEERFUL.
 
 vivaciously:
 1.  vīvācĭter (late): Fulg.: in comp., Prud.
@@ -116132,7 +116127,7 @@ II.  An emetic: mĕdĭcāmentum vŏmĭfĭcum: Coel. Aurel.: v. EMETIC.
 
 vomit (v.):
 I.  Trans.:
-1.  vŏmo, ui, ĭtum, 3: to v. blood, v. sanguinem, Plin. 26, 13, 84. Transf. in gen.: Charybdis v.s forth the waves, Charybdis v. fluctus, Ov. H. 12, 125: Virg. G. 2, 462.
+1.  vŏmo, ui, itum, 3: to v. blood, v. sanguinem, Plin. 26, 13, 84. Transf. in gen.: Charybdis v.s forth the waves, Charybdis v. fluctus, Ov. H. 12, 125: Virg. G. 2, 462.
 2.  ēvŏmo, ui, ĭtum, 3: Cic. N. D. 2, 49, 124. Transf. in gen.: to v. forth flames, flammas e., Plin. Fig.: he v.’d forth a speech upon me, in me orationem e., Cic. Phil. 5, 7, 20.
 3.  ēructo, 1: v.ing venom, saniem e., Virg. Aen. 3, 362: in gen., Tartarus v.ing horrid steam, Tartarus horrificos e. faucibus aestus, Lucr. 3, 1025: Virg.
 II.  Intrans.: vŏmo, ui, ĭtum, 3: Cic. Fin. 2, 8, 23.
@@ -118690,7 +118685,7 @@ witch: (subs.):
 witch (v.): v. TO BEWITCH.
 
 witchcraft:
-1.  māgĭcē, ēs, ars magĭca: arts of w., magicae artes, Virg. Aen. 4, 493: v. MAGIC.
+1.  măgĭcē, ēs, ars magĭca: arts of w., magicae artes, Virg. Aen. 4, 493: v. MAGIC.
 2.  carmĭna, ĭnum, n. pl. (charms, spells): Circe by w. changed Ulysses’ crew, carminibus Circe socios mutavit Ulixi, Virg. E. 8, 70
 3.  cantus, ūs: w. attempts e’en to draw down the moon from her car, cantus et e curru lunam deducere tentat, Tib. 1, 8, 21.
 4.  vĕnēfĭcium: w. and enchantments, veneficia et cantiones, Cic. Brut. 60, 217.
